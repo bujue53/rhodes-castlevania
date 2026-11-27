@@ -1,0 +1,593 @@
+PASS physical subtraction
+PASS physical zero floor
+PASS arts percent normalization
+PASS true damage bypass
+PASS elemental treated as true damage
+PASS incoming arts
+PASS incoming physical armor
+PASS catalog roster
+PASS char_172_svrash two talents and three skills
+PASS char_172_svrash 强力击·γ型 recharge mode
+PASS attack adds one SP
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_172_svrash 雪境生存法则 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_172_svrash 真银斩 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_103_angel two talents and three skills
+PASS char_103_angel 冲锋模式 recharge mode
+PASS attack adds one SP
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_103_angel 扫射模式 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_103_angel 过载模式 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_180_amgoat two talents and three skills
+PASS char_180_amgoat 二重咏唱 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_180_amgoat 点燃 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_180_amgoat 火山 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_400_weedy two talents and three skills
+PASS char_400_weedy 炮管敲击 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_400_weedy 水炮模式 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_400_weedy 液氮大炮 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_017_huang two talents and three skills
+PASS char_017_huang 强力击·γ型 recharge mode
+PASS attack adds one SP
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_017_huang 链锯延伸模块 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_017_huang 沸腾爆裂 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_340_shwaz two talents and three skills
+PASS char_340_shwaz 强弩 recharge mode
+PASS attack adds one SP
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_340_shwaz 暮眼锐瞳 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_340_shwaz 战术的终结 recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_2013_cerber two talents and three skills
+PASS char_2013_cerber “很冰的斧” recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS char_2013_cerber “很热的刀” recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS char_2013_cerber “很重的枪” recharge mode
+PASS SP cap
+PASS ready skill consumes charge
+PASS one charge consumed
+PASS duration persists
+PASS active skill does not recharge
+PASS duration expires
+PASS Weedy permanent S2
+PASS Eyja initial SP talent
+PASS atlas page exists char_017_huang.png
+PASS char_017_huang animations parse Spine 3.8.99
+SKINS char_017_huang: default=146
+PASS char_017_huang / Attack pose 0
+PASS char_017_huang / Attack pose 1
+PASS char_017_huang / Attack pose 2
+PASS char_017_huang / Attack_Down pose 0
+PASS char_017_huang / Attack_Down pose 1
+PASS char_017_huang / Attack_Down pose 2
+PASS char_017_huang / Default pose 0
+PASS char_017_huang / Default pose 1
+PASS char_017_huang / Default pose 2
+PASS char_017_huang / Die pose 0
+PASS char_017_huang / Die pose 1
+PASS char_017_huang / Die pose 2
+PASS char_017_huang / Idle pose 0
+PASS char_017_huang / Idle pose 1
+PASS char_017_huang / Idle pose 2
+PASS char_017_huang / Skill_1 pose 0
+PASS char_017_huang / Skill_1 pose 1
+PASS char_017_huang / Skill_1 pose 2
+PASS char_017_huang / Skill_1_Begin pose 0
+PASS char_017_huang / Skill_1_Begin pose 1
+PASS char_017_huang / Skill_1_Begin pose 2
+PASS char_017_huang / Skill_1_Die pose 0
+PASS char_017_huang / Skill_1_Die pose 1
+PASS char_017_huang / Skill_1_Die pose 2
+PASS char_017_huang / Skill_1_Down pose 0
+PASS char_017_huang / Skill_1_Down pose 1
+PASS char_017_huang / Skill_1_Down pose 2
+PASS char_017_huang / Skill_1_Idle pose 0
+PASS char_017_huang / Skill_1_Idle pose 1
+PASS char_017_huang / Skill_1_Idle pose 2
+PASS char_017_huang / Skill_2_Begin pose 0
+PASS char_017_huang / Skill_2_Begin pose 1
+PASS char_017_huang / Skill_2_Begin pose 2
+PASS char_017_huang / Skill_2_Down_Begin pose 0
+PASS char_017_huang / Skill_2_Down_Begin pose 1
+PASS char_017_huang / Skill_2_Down_Begin pose 2
+PASS char_017_huang / Skill_2_Loop pose 0
+PASS char_017_huang / Skill_2_Loop pose 1
+PASS char_017_huang / Skill_2_Loop pose 2
+PASS char_017_huang / Skill_2_Loop_Down pose 0
+PASS char_017_huang / Skill_2_Loop_Down pose 1
+PASS char_017_huang / Skill_2_Loop_Down pose 2
+PASS char_017_huang / Skill_2_Loop_Down_End pose 0
+PASS char_017_huang / Skill_2_Loop_Down_End pose 1
+PASS char_017_huang / Skill_2_Loop_Down_End pose 2
+PASS char_017_huang / Skill_2_Loop_End pose 0
+PASS char_017_huang / Skill_2_Loop_End pose 1
+PASS char_017_huang / Skill_2_Loop_End pose 2
+PASS char_017_huang / Start pose 0
+PASS char_017_huang / Start pose 1
+PASS char_017_huang / Start pose 2
+PASS char_017_huang idle pose has visible attachments
+ANIMATIONS char_017_huang: Attack, Attack_Down, Default, Die, Idle, Skill_1, Skill_1_Begin, Skill_1_Die, Skill_1_Down, Skill_1_Idle, Skill_2_Begin, Skill_2_Down_Begin, Skill_2_Loop, Skill_2_Loop_Down, Skill_2_Loop_Down_End, Skill_2_Loop_End, Start
+PASS atlas page exists char_103_angel.png
+PASS char_103_angel animations parse Spine 3.8.99
+SKINS char_103_angel: default=38
+PASS char_103_angel / Attack pose 0
+PASS char_103_angel / Attack pose 1
+PASS char_103_angel / Attack pose 2
+PASS char_103_angel / Default pose 0
+PASS char_103_angel / Default pose 1
+PASS char_103_angel / Default pose 2
+PASS char_103_angel / Die pose 0
+PASS char_103_angel / Die pose 1
+PASS char_103_angel / Die pose 2
+PASS char_103_angel / Idle pose 0
+PASS char_103_angel / Idle pose 1
+PASS char_103_angel / Idle pose 2
+PASS char_103_angel / Start pose 0
+PASS char_103_angel / Start pose 1
+PASS char_103_angel / Start pose 2
+PASS char_103_angel idle pose has visible attachments
+ANIMATIONS char_103_angel: Attack, Default, Die, Idle, Start
+PASS atlas page exists char_172_svrash.png
+PASS char_172_svrash animations parse Spine 3.8.99
+SKINS char_172_svrash: default=50
+PASS char_172_svrash / Attack pose 0
+PASS char_172_svrash / Attack pose 1
+PASS char_172_svrash / Attack pose 2
+PASS char_172_svrash / Combat pose 0
+PASS char_172_svrash / Combat pose 1
+PASS char_172_svrash / Combat pose 2
+PASS char_172_svrash / Combat_Down pose 0
+PASS char_172_svrash / Combat_Down pose 1
+PASS char_172_svrash / Combat_Down pose 2
+PASS char_172_svrash / Default pose 0
+PASS char_172_svrash / Default pose 1
+PASS char_172_svrash / Default pose 2
+PASS char_172_svrash / Die pose 0
+PASS char_172_svrash / Die pose 1
+PASS char_172_svrash / Die pose 2
+PASS char_172_svrash / Idle pose 0
+PASS char_172_svrash / Idle pose 1
+PASS char_172_svrash / Idle pose 2
+PASS char_172_svrash / Skill pose 0
+PASS char_172_svrash / Skill pose 1
+PASS char_172_svrash / Skill pose 2
+PASS char_172_svrash / Start pose 0
+PASS char_172_svrash / Start pose 1
+PASS char_172_svrash / Start pose 2
+PASS char_172_svrash idle pose has visible attachments
+ANIMATIONS char_172_svrash: Attack, Combat, Combat_Down, Default, Die, Idle, Skill, Start
+PASS atlas page exists char_180_amgoat.png
+PASS char_180_amgoat animations parse Spine 3.8.99
+SKINS char_180_amgoat: default=70
+PASS char_180_amgoat / Attack pose 0
+PASS char_180_amgoat / Attack pose 1
+PASS char_180_amgoat / Attack pose 2
+PASS char_180_amgoat / Default pose 0
+PASS char_180_amgoat / Default pose 1
+PASS char_180_amgoat / Default pose 2
+PASS char_180_amgoat / Die pose 0
+PASS char_180_amgoat / Die pose 1
+PASS char_180_amgoat / Die pose 2
+PASS char_180_amgoat / Idle pose 0
+PASS char_180_amgoat / Idle pose 1
+PASS char_180_amgoat / Idle pose 2
+PASS char_180_amgoat / Skill_End pose 0
+PASS char_180_amgoat / Skill_End pose 1
+PASS char_180_amgoat / Skill_End pose 2
+PASS char_180_amgoat / Skill_Loop pose 0
+PASS char_180_amgoat / Skill_Loop pose 1
+PASS char_180_amgoat / Skill_Loop pose 2
+PASS char_180_amgoat / Skill_Start pose 0
+PASS char_180_amgoat / Skill_Start pose 1
+PASS char_180_amgoat / Skill_Start pose 2
+PASS char_180_amgoat / Start pose 0
+PASS char_180_amgoat / Start pose 1
+PASS char_180_amgoat / Start pose 2
+PASS char_180_amgoat idle pose has visible attachments
+ANIMATIONS char_180_amgoat: Attack, Default, Die, Idle, Skill_End, Skill_Loop, Skill_Start, Start
+PASS atlas page exists char_2013_cerber.png
+PASS char_2013_cerber animations parse Spine 3.8.99
+SKINS char_2013_cerber: default=108
+PASS char_2013_cerber / Attack pose 0
+PASS char_2013_cerber / Attack pose 1
+PASS char_2013_cerber / Attack pose 2
+PASS char_2013_cerber / Default pose 0
+PASS char_2013_cerber / Default pose 1
+PASS char_2013_cerber / Default pose 2
+PASS char_2013_cerber / Die pose 0
+PASS char_2013_cerber / Die pose 1
+PASS char_2013_cerber / Die pose 2
+PASS char_2013_cerber / Idle pose 0
+PASS char_2013_cerber / Idle pose 1
+PASS char_2013_cerber / Idle pose 2
+PASS char_2013_cerber / Skill_1 pose 0
+PASS char_2013_cerber / Skill_1 pose 1
+PASS char_2013_cerber / Skill_1 pose 2
+PASS char_2013_cerber / Skill_2_Begin pose 0
+PASS char_2013_cerber / Skill_2_Begin pose 1
+PASS char_2013_cerber / Skill_2_Begin pose 2
+PASS char_2013_cerber / Skill_2_End pose 0
+PASS char_2013_cerber / Skill_2_End pose 1
+PASS char_2013_cerber / Skill_2_End pose 2
+PASS char_2013_cerber / Skill_2_Idle pose 0
+PASS char_2013_cerber / Skill_2_Idle pose 1
+PASS char_2013_cerber / Skill_2_Idle pose 2
+PASS char_2013_cerber / Skill_2_Loop pose 0
+PASS char_2013_cerber / Skill_2_Loop pose 1
+PASS char_2013_cerber / Skill_2_Loop pose 2
+PASS char_2013_cerber / Skill_3 pose 0
+PASS char_2013_cerber / Skill_3 pose 1
+PASS char_2013_cerber / Skill_3 pose 2
+PASS char_2013_cerber / Start pose 0
+PASS char_2013_cerber / Start pose 1
+PASS char_2013_cerber / Start pose 2
+PASS char_2013_cerber idle pose has visible attachments
+ANIMATIONS char_2013_cerber: Attack, Default, Die, Idle, Skill_1, Skill_2_Begin, Skill_2_End, Skill_2_Idle, Skill_2_Loop, Skill_3, Start
+PASS atlas page exists char_340_shwaz.png
+PASS char_340_shwaz animations parse Spine 3.8.99
+SKINS char_340_shwaz: default=130
+PASS char_340_shwaz / Attack_Begin pose 0
+PASS char_340_shwaz / Attack_Begin pose 1
+PASS char_340_shwaz / Attack_Begin pose 2
+PASS char_340_shwaz / Attack_End pose 0
+PASS char_340_shwaz / Attack_End pose 1
+PASS char_340_shwaz / Attack_End pose 2
+PASS char_340_shwaz / Attack_Loop pose 0
+PASS char_340_shwaz / Attack_Loop pose 1
+PASS char_340_shwaz / Attack_Loop pose 2
+PASS char_340_shwaz / Default pose 0
+PASS char_340_shwaz / Default pose 1
+PASS char_340_shwaz / Default pose 2
+PASS char_340_shwaz / Die pose 0
+PASS char_340_shwaz / Die pose 1
+PASS char_340_shwaz / Die pose 2
+PASS char_340_shwaz / Idle pose 0
+PASS char_340_shwaz / Idle pose 1
+PASS char_340_shwaz / Idle pose 2
+PASS char_340_shwaz / Skill_Begin pose 0
+PASS char_340_shwaz / Skill_Begin pose 1
+PASS char_340_shwaz / Skill_Begin pose 2
+PASS char_340_shwaz / Skill_End pose 0
+PASS char_340_shwaz / Skill_End pose 1
+PASS char_340_shwaz / Skill_End pose 2
+PASS char_340_shwaz / Skill_Idle pose 0
+PASS char_340_shwaz / Skill_Idle pose 1
+PASS char_340_shwaz / Skill_Idle pose 2
+PASS char_340_shwaz / Skill_Loop pose 0
+PASS char_340_shwaz / Skill_Loop pose 1
+PASS char_340_shwaz / Skill_Loop pose 2
+PASS char_340_shwaz / Start pose 0
+PASS char_340_shwaz / Start pose 1
+PASS char_340_shwaz / Start pose 2
+PASS char_340_shwaz idle pose has visible attachments
+ANIMATIONS char_340_shwaz: Attack_Begin, Attack_End, Attack_Loop, Default, Die, Idle, Skill_Begin, Skill_End, Skill_Idle, Skill_Loop, Start
+PASS atlas page exists char_400_weedy.png
+PASS char_400_weedy animations parse Spine 3.8.99
+SKINS char_400_weedy: default=76
+PASS char_400_weedy / Attack pose 0
+PASS char_400_weedy / Attack pose 1
+PASS char_400_weedy / Attack pose 2
+PASS char_400_weedy / Default pose 0
+PASS char_400_weedy / Default pose 1
+PASS char_400_weedy / Default pose 2
+PASS char_400_weedy / Die pose 0
+PASS char_400_weedy / Die pose 1
+PASS char_400_weedy / Die pose 2
+PASS char_400_weedy / Idle pose 0
+PASS char_400_weedy / Idle pose 1
+PASS char_400_weedy / Idle pose 2
+PASS char_400_weedy / Skill pose 0
+PASS char_400_weedy / Skill pose 1
+PASS char_400_weedy / Skill pose 2
+PASS char_400_weedy / Skill_3 pose 0
+PASS char_400_weedy / Skill_3 pose 1
+PASS char_400_weedy / Skill_3 pose 2
+PASS char_400_weedy / Skill_2_Attack pose 0
+PASS char_400_weedy / Skill_2_Attack pose 1
+PASS char_400_weedy / Skill_2_Attack pose 2
+PASS char_400_weedy / Skill_2_Attack_Down pose 0
+PASS char_400_weedy / Skill_2_Attack_Down pose 1
+PASS char_400_weedy / Skill_2_Attack_Down pose 2
+PASS char_400_weedy / Skill_2_Begin pose 0
+PASS char_400_weedy / Skill_2_Begin pose 1
+PASS char_400_weedy / Skill_2_Begin pose 2
+PASS char_400_weedy / Skill_2_Idle pose 0
+PASS char_400_weedy / Skill_2_Idle pose 1
+PASS char_400_weedy / Skill_2_Idle pose 2
+PASS char_400_weedy / Skill_3_Down pose 0
+PASS char_400_weedy / Skill_3_Down pose 1
+PASS char_400_weedy / Skill_3_Down pose 2
+PASS char_400_weedy / Start pose 0
+PASS char_400_weedy / Start pose 1
+PASS char_400_weedy / Start pose 2
+PASS char_400_weedy idle pose has visible attachments
+ANIMATIONS char_400_weedy: Attack, Default, Die, Idle, Skill, Skill_3, Skill_2_Attack, Skill_2_Attack_Down, Skill_2_Begin, Skill_2_Idle, Skill_3_Down, Start
+PASS atlas page exists enemy_1002_nsabr.png
+PASS enemy_1002_nsabr animations parse Spine 3.8.99
+SKINS enemy_1002_nsabr: default=25
+PASS enemy_1002_nsabr / Attack pose 0
+PASS enemy_1002_nsabr / Attack pose 1
+PASS enemy_1002_nsabr / Attack pose 2
+PASS enemy_1002_nsabr / Default pose 0
+PASS enemy_1002_nsabr / Default pose 1
+PASS enemy_1002_nsabr / Default pose 2
+PASS enemy_1002_nsabr / Die pose 0
+PASS enemy_1002_nsabr / Die pose 1
+PASS enemy_1002_nsabr / Die pose 2
+PASS enemy_1002_nsabr / Idle pose 0
+PASS enemy_1002_nsabr / Idle pose 1
+PASS enemy_1002_nsabr / Idle pose 2
+PASS enemy_1002_nsabr / Move_Down pose 0
+PASS enemy_1002_nsabr / Move_Down pose 1
+PASS enemy_1002_nsabr / Move_Down pose 2
+PASS enemy_1002_nsabr / Move_Loop pose 0
+PASS enemy_1002_nsabr / Move_Loop pose 1
+PASS enemy_1002_nsabr / Move_Loop pose 2
+PASS enemy_1002_nsabr / Move_Up pose 0
+PASS enemy_1002_nsabr / Move_Up pose 1
+PASS enemy_1002_nsabr / Move_Up pose 2
+PASS enemy_1002_nsabr / Run_Loop pose 0
+PASS enemy_1002_nsabr / Run_Loop pose 1
+PASS enemy_1002_nsabr / Run_Loop pose 2
+PASS enemy_1002_nsabr / Run_Loop_02 pose 0
+PASS enemy_1002_nsabr / Run_Loop_02 pose 1
+PASS enemy_1002_nsabr / Run_Loop_02 pose 2
+PASS enemy_1002_nsabr / x_Move_Loop pose 0
+PASS enemy_1002_nsabr / x_Move_Loop pose 1
+PASS enemy_1002_nsabr / x_Move_Loop pose 2
+PASS enemy_1002_nsabr idle pose has visible attachments
+ANIMATIONS enemy_1002_nsabr: Attack, Default, Die, Idle, Move_Down, Move_Loop, Move_Up, Run_Loop, Run_Loop_02, x_Move_Loop
+PASS atlas page exists enemy_1003_ncbow.png
+PASS enemy_1003_ncbow animations parse Spine 3.8.99
+SKINS enemy_1003_ncbow: default=27
+PASS enemy_1003_ncbow / Attack pose 0
+PASS enemy_1003_ncbow / Attack pose 1
+PASS enemy_1003_ncbow / Attack pose 2
+PASS enemy_1003_ncbow / Combat pose 0
+PASS enemy_1003_ncbow / Combat pose 1
+PASS enemy_1003_ncbow / Combat pose 2
+PASS enemy_1003_ncbow / Default pose 0
+PASS enemy_1003_ncbow / Default pose 1
+PASS enemy_1003_ncbow / Default pose 2
+PASS enemy_1003_ncbow / Die pose 0
+PASS enemy_1003_ncbow / Die pose 1
+PASS enemy_1003_ncbow / Die pose 2
+PASS enemy_1003_ncbow / Idle pose 0
+PASS enemy_1003_ncbow / Idle pose 1
+PASS enemy_1003_ncbow / Idle pose 2
+PASS enemy_1003_ncbow / Move_Loop pose 0
+PASS enemy_1003_ncbow / Move_Loop pose 1
+PASS enemy_1003_ncbow / Move_Loop pose 2
+PASS enemy_1003_ncbow idle pose has visible attachments
+ANIMATIONS enemy_1003_ncbow: Attack, Combat, Default, Die, Idle, Move_Loop
+PASS atlas page exists enemy_1006_shield.png
+PASS enemy_1006_shield animations parse Spine 3.8.99
+SKINS enemy_1006_shield: default=15
+PASS enemy_1006_shield / Attack pose 0
+PASS enemy_1006_shield / Attack pose 1
+PASS enemy_1006_shield / Attack pose 2
+PASS enemy_1006_shield / Default pose 0
+PASS enemy_1006_shield / Default pose 1
+PASS enemy_1006_shield / Default pose 2
+PASS enemy_1006_shield / Die pose 0
+PASS enemy_1006_shield / Die pose 1
+PASS enemy_1006_shield / Die pose 2
+PASS enemy_1006_shield / Idle pose 0
+PASS enemy_1006_shield / Idle pose 1
+PASS enemy_1006_shield / Idle pose 2
+PASS enemy_1006_shield / Move_Begin pose 0
+PASS enemy_1006_shield / Move_Begin pose 1
+PASS enemy_1006_shield / Move_Begin pose 2
+PASS enemy_1006_shield / Move_End pose 0
+PASS enemy_1006_shield / Move_End pose 1
+PASS enemy_1006_shield / Move_End pose 2
+PASS enemy_1006_shield / Move_Loop pose 0
+PASS enemy_1006_shield / Move_Loop pose 1
+PASS enemy_1006_shield / Move_Loop pose 2
+PASS enemy_1006_shield idle pose has visible attachments
+ANIMATIONS enemy_1006_shield: Attack, Default, Die, Idle, Move_Begin, Move_End, Move_Loop
+PASS atlas page exists enemy_1006_shield_2.png
+PASS enemy_1006_shield_2 animations parse Spine 3.8.99
+SKINS enemy_1006_shield_2: default=15
+PASS enemy_1006_shield_2 / Attack pose 0
+PASS enemy_1006_shield_2 / Attack pose 1
+PASS enemy_1006_shield_2 / Attack pose 2
+PASS enemy_1006_shield_2 / Default pose 0
+PASS enemy_1006_shield_2 / Default pose 1
+PASS enemy_1006_shield_2 / Default pose 2
+PASS enemy_1006_shield_2 / Die pose 0
+PASS enemy_1006_shield_2 / Die pose 1
+PASS enemy_1006_shield_2 / Die pose 2
+PASS enemy_1006_shield_2 / Idle pose 0
+PASS enemy_1006_shield_2 / Idle pose 1
+PASS enemy_1006_shield_2 / Idle pose 2
+PASS enemy_1006_shield_2 / Move_Begin pose 0
+PASS enemy_1006_shield_2 / Move_Begin pose 1
+PASS enemy_1006_shield_2 / Move_Begin pose 2
+PASS enemy_1006_shield_2 / Move_End pose 0
+PASS enemy_1006_shield_2 / Move_End pose 1
+PASS enemy_1006_shield_2 / Move_End pose 2
+PASS enemy_1006_shield_2 / Move_Loop pose 0
+PASS enemy_1006_shield_2 / Move_Loop pose 1
+PASS enemy_1006_shield_2 / Move_Loop pose 2
+PASS enemy_1006_shield_2 idle pose has visible attachments
+ANIMATIONS enemy_1006_shield_2: Attack, Default, Die, Idle, Move_Begin, Move_End, Move_Loop
+PASS atlas page exists enemy_1011_wizard.png
+PASS enemy_1011_wizard animations parse Spine 3.8.99
+SKINS enemy_1011_wizard: Wizard=16
+PASS enemy_1011_wizard / Attack pose 0
+PASS enemy_1011_wizard / Attack pose 1
+PASS enemy_1011_wizard / Attack pose 2
+PASS enemy_1011_wizard / Default pose 0
+PASS enemy_1011_wizard / Default pose 1
+PASS enemy_1011_wizard / Default pose 2
+PASS enemy_1011_wizard / Die pose 0
+PASS enemy_1011_wizard / Die pose 1
+PASS enemy_1011_wizard / Die pose 2
+PASS enemy_1011_wizard / Idle pose 0
+PASS enemy_1011_wizard / Idle pose 1
+PASS enemy_1011_wizard / Idle pose 2
+PASS enemy_1011_wizard / Move_Begin pose 0
+PASS enemy_1011_wizard / Move_Begin pose 1
+PASS enemy_1011_wizard / Move_Begin pose 2
+PASS enemy_1011_wizard / Move_End pose 0
+PASS enemy_1011_wizard / Move_End pose 1
+PASS enemy_1011_wizard / Move_End pose 2
+PASS enemy_1011_wizard / Move_Loop pose 0
+PASS enemy_1011_wizard / Move_Loop pose 1
+PASS enemy_1011_wizard / Move_Loop pose 2
+PASS enemy_1011_wizard idle pose has visible attachments
+ANIMATIONS enemy_1011_wizard: Attack, Default, Die, Idle, Move_Begin, Move_End, Move_Loop
+PASS atlas page exists enemy_1019_jshoot.png
+PASS enemy_1019_jshoot animations parse Spine 3.8.99
+SKINS enemy_1019_jshoot: default=31
+PASS enemy_1019_jshoot / Attack pose 0
+PASS enemy_1019_jshoot / Attack pose 1
+PASS enemy_1019_jshoot / Attack pose 2
+PASS enemy_1019_jshoot / Combat pose 0
+PASS enemy_1019_jshoot / Combat pose 1
+PASS enemy_1019_jshoot / Combat pose 2
+PASS enemy_1019_jshoot / Default pose 0
+PASS enemy_1019_jshoot / Default pose 1
+PASS enemy_1019_jshoot / Default pose 2
+PASS enemy_1019_jshoot / Die pose 0
+PASS enemy_1019_jshoot / Die pose 1
+PASS enemy_1019_jshoot / Die pose 2
+PASS enemy_1019_jshoot / Idle pose 0
+PASS enemy_1019_jshoot / Idle pose 1
+PASS enemy_1019_jshoot / Idle pose 2
+PASS enemy_1019_jshoot / Move pose 0
+PASS enemy_1019_jshoot / Move pose 1
+PASS enemy_1019_jshoot / Move pose 2
+PASS enemy_1019_jshoot idle pose has visible attachments
+ANIMATIONS enemy_1019_jshoot: Attack, Combat, Default, Die, Idle, Move
+PASS atlas page exists enemy_1033_handax.png
+PASS enemy_1033_handax animations parse Spine 3.8.99
+SKINS enemy_1033_handax: default=25
+PASS enemy_1033_handax / Attack pose 0
+PASS enemy_1033_handax / Attack pose 1
+PASS enemy_1033_handax / Attack pose 2
+PASS enemy_1033_handax / Default pose 0
+PASS enemy_1033_handax / Default pose 1
+PASS enemy_1033_handax / Default pose 2
+PASS enemy_1033_handax / Die pose 0
+PASS enemy_1033_handax / Die pose 1
+PASS enemy_1033_handax / Die pose 2
+PASS enemy_1033_handax / Idle pose 0
+PASS enemy_1033_handax / Idle pose 1
+PASS enemy_1033_handax / Idle pose 2
+PASS enemy_1033_handax / Move pose 0
+PASS enemy_1033_handax / Move pose 1
+PASS enemy_1033_handax / Move pose 2
+PASS enemy_1033_handax idle pose has visible attachments
+ANIMATIONS enemy_1033_handax: Attack, Default, Die, Idle, Move
+PASS atlas page exists token_10009_weedy_cannon.png
+PASS token_10009_weedy_cannon animations parse Spine 3.8.99
+SKINS token_10009_weedy_cannon: default=14
+PASS token_10009_weedy_cannon / Attack_Begin pose 0
+PASS token_10009_weedy_cannon / Attack_Begin pose 1
+PASS token_10009_weedy_cannon / Attack_Begin pose 2
+PASS token_10009_weedy_cannon / Attack_End pose 0
+PASS token_10009_weedy_cannon / Attack_End pose 1
+PASS token_10009_weedy_cannon / Attack_End pose 2
+PASS token_10009_weedy_cannon / Attack_Loop pose 0
+PASS token_10009_weedy_cannon / Attack_Loop pose 1
+PASS token_10009_weedy_cannon / Attack_Loop pose 2
+PASS token_10009_weedy_cannon / Default pose 0
+PASS token_10009_weedy_cannon / Default pose 1
+PASS token_10009_weedy_cannon / Default pose 2
+PASS token_10009_weedy_cannon / Idle pose 0
+PASS token_10009_weedy_cannon / Idle pose 1
+PASS token_10009_weedy_cannon / Idle pose 2
+PASS token_10009_weedy_cannon / Skill pose 0
+PASS token_10009_weedy_cannon / Skill pose 1
+PASS token_10009_weedy_cannon / Skill pose 2
+PASS token_10009_weedy_cannon / Start pose 0
+PASS token_10009_weedy_cannon / Start pose 1
+PASS token_10009_weedy_cannon / Start pose 2
+PASS token_10009_weedy_cannon idle pose has visible attachments
+ANIMATIONS token_10009_weedy_cannon: Attack_Begin, Attack_End, Attack_Loop, Default, Idle, Skill, Start
+PASS: 649136 assertions across 1,000 seeds. 1000 distinct layouts; 1000 encounter sets. Eight room types, seven enemies, lower corridor clearance/climbable obstacles, upper/lower rewards, supported clear spawns, ladder shafts, solid enclosure, deterministic replay, shared-junction guards and rewards verified. Traversal physics are checked separately in the Windows player.
+ALL PASSED: 561 checks. Unity runtime acceptance is separate.

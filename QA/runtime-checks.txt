@@ -1,0 +1,260 @@
+SMOKE_PASS incoming physical defense
+SMOKE_PASS incoming arts resistance
+SMOKE_PASS invulnerability rejects damage
+SMOKE_PASS flask healing has windup
+SMOKE_PASS flask restores sixty percent and consumes charge
+SMOKE_PASS incoming hit interrupts flask
+SMOKE_PASS floor collision
+SMOKE_PASS horizontal movement
+SMOKE_PASS jump impulse
+SMOKE_PASS dodge invulnerability
+SMOKE_PASS crouch collider
+SMOKE_PASS one-way platform landing
+SMOKE_PASS drop through marked platform
+SMOKE_PASS W ladder climb
+SMOKE_PASS ladder snaps from forgiving entry radius
+SMOKE_PASS diagonal climb retains ladder
+SMOKE_PASS ladder release holds position
+SMOKE_PASS jump from ladder has upward impulse
+SMOKE_PASS ladder jump preserves air jump
+SMOKE_PASS ladder top exits onto platform automatically
+SMOKE_PASS holding up at ladder top does not regrab
+SMOKE_PASS down from top passes one-way platform
+SMOKE_PASS ladder bottom exits onto floor
+SMOKE_PASS ladder 1 reaches upper landing
+SMOKE_PASS ladder 1 reaches lower landing
+SMOKE_PASS ladder 2 reaches upper landing
+SMOKE_PASS ladder 2 reaches lower landing
+SMOKE_PASS ladder 3 reaches upper landing
+SMOKE_PASS ladder 3 reaches lower landing
+SMOKE_PASS ladder 4 reaches upper landing
+SMOKE_PASS ladder 4 reaches lower landing
+SMOKE_PASS sideways dismount retains momentum
+SMOKE_PASS dodge cancels ladder immediately
+SMOKE_PASS double jump adds responsive air impulse
+SMOKE_PASS holding jump produces a higher arc
+SMOKE_PASS jump input buffers before landing
+SMOKE_PASS coyote jump uses ground jump after leaving edge
+SMOKE_PASS low tunnel blocks standing player
+SMOKE_PASS crouching traverses low tunnel
+SMOKE_PASS optional branch supply rewards exploration
+SMOKE_PASS melee hit
+SMOKE_PASS manual S3 activation
+SMOKE_PASS optional enemies do not force clearing side routes
+SMOKE_PASS Exusiai auto S3
+SMOKE_PASS projectile hit class 1
+SMOKE_PASS Eyjafjalla passive S1
+SMOKE_PASS projectile hit class 2
+SMOKE_PASS Weedy infinite auto S2
+SMOKE_PASS Weedy summon
+SMOKE_PASS projectile hit class 3
+SMOKE_PASS clear opens gates
+SMOKE_PASS exit victory
+SMOKE_PASS death state
+SMOKE_PASS restart loop
+SMOKE_PASS seven selectable operators have portraits
+SMOKE_PASS independent operator identity 煌
+SMOKE_PASS new operator does not inherit Exusiai HP talent 4
+SMOKE_PASS Blaze S1 is 290 percent physical saw attack
+SMOKE_PASS Blaze basic saw attack hits exactly three of four targets
+SMOKE_PASS Blaze S2 permanent defense and attack stance
+SMOKE_PASS Blaze S3 eight automatic cuts and one ninth-second burst
+SMOKE_PASS Blaze burst pays maximum HP cost before survival floor
+SMOKE_PASS Blaze fatal hit triggers once-only emergency defibrillator
+SMOKE_PASS Blaze last stand enforces six-second HP floor
+SMOKE_PASS Blaze gains status duration resistance after fifteen seconds
+SMOKE_PASS Blaze emergency rescue cannot repeat after HP floor expires
+SMOKE_PASS new operator temporary state resets 4
+SMOKE_PASS independent operator identity 黑
+SMOKE_PASS new operator does not inherit Exusiai HP talent 5
+SMOKE_PASS Schwarz team attack talent needs another sniper
+SMOKE_PASS Schwarz guaranteed S3 hit applies timed armor break
+SMOKE_PASS Schwarz damage uses own attack bonus and triggering hit armor break
+SMOKE_PASS Schwarz heavy shot interval is two seconds
+SMOKE_PASS Schwarz S3 remains manual
+SMOKE_PASS new operator temporary state resets 5
+SMOKE_PASS independent operator identity 刻俄柏
+SMOKE_PASS new operator does not inherit Exusiai HP talent 6
+SMOKE_PASS Ceobe isolation talent increases attack
+SMOKE_PASS Ceobe S1 applies three-second root
+SMOKE_PASS Ceobe main arts plus target defense talent damage
+SMOKE_PASS Ceobe root alone stops movement without stun
+SMOKE_PASS Ceobe S2 has independent rapid interval and charged S1
+SMOKE_PASS Ceobe S3 switches to physical and applies silence
+SMOKE_PASS Ceobe S3 retains separate arts talent damage
+SMOKE_PASS Ceobe S2 reaches high defense target behind nearer enemy
+SMOKE_PASS Ceobe S3 reaches low defense target behind nearer enemy
+SMOKE_PASS Ceobe locked projectile expires when its target dies
+SMOKE_PASS new operator temporary state resets 6
+SMOKE_PASS generated run instantiates encounter plan
+SMOKE_PASS starting point has space before the first attack
+SMOKE_PASS Japanese deployment voice loaded and played
+SMOKE_PASS 银灰 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 能天使 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 艾雅法拉 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 温蒂 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 煌 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 黑 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS 刻俄柏 nine Japanese voice clips decode to non-silent audio
+SMOKE_PASS generated ladder 0 upper landing
+SMOKE_PASS generated ladder 0 lower landing
+SMOKE_PASS generated ladder 1 upper landing
+SMOKE_PASS generated ladder 1 lower landing
+SMOKE_PASS generated ladder 2 upper landing
+SMOKE_PASS generated ladder 2 lower landing
+SMOKE_PASS fall lands inside enclosed world x=-3
+SMOKE_PASS fall lands inside enclosed world x=18
+SMOKE_PASS fall lands inside enclosed world x=40
+SMOKE_PASS fall lands inside enclosed world x=61
+SMOKE_PASS fall lands inside enclosed world x=84
+SMOKE_PASS fall lands inside enclosed world x=105
+SMOKE_PASS fall lands inside enclosed world x=138
+SMOKE_PASS solid left world wall
+SMOKE_PASS solid right world wall
+SMOKE_PASS room clear offers paused three-choice reward
+SMOKE_PASS relic choice applies and unlocks next region
+SMOKE_PASS attack relic changes combat stat
+SMOKE_PASS vitality relic increases health
+SMOKE_PASS SP relic increases natural recovery
+SMOKE_PASS SP relic preserves skill duration
+SMOKE_PASS agility relic reduces dodge cooldown
+SMOKE_PASS siphon relic heals on enemy defeat
+SMOKE_PASS first aid relic restores flasks and boosts healing
+SMOKE_PASS new run clears all relics
+SMOKE_PASS retry creates a fresh seed
+SMOKE_PASS signature skill triggers Japanese combat voice class 0
+SMOKE_PASS signature skill triggers Japanese combat voice class 1
+SMOKE_PASS signature projectile has distinct style class 1
+SMOKE_PASS signature skill triggers Japanese combat voice class 2
+SMOKE_PASS signature projectile has distinct style class 2
+SMOKE_PASS signature skill triggers Japanese combat voice class 3
+SMOKE_PASS signature projectile has distinct style class 3
+SMOKE_PASS procedural run completes both rewards and plays victory voice
+SMOKE_PASS death plays Japanese retreat voice
+SMOKE_PASS death restarts a clean procedural run
+SMOKE_PASS heavy armor physical subtraction from side 1
+SMOKE_PASS heavy armor has no directional arts immunity side 1
+SMOKE_PASS low attack is stopped by defense from either side 1
+SMOKE_PASS heavy armor physical subtraction from side -1
+SMOKE_PASS heavy armor has no directional arts immunity side -1
+SMOKE_PASS low attack is stopped by defense from either side -1
+SMOKE_PASS zero damage explains attack versus defense
+SMOKE_PASS room 6 wall side 1 climbs and mantles 0/悬廊西墩
+SMOKE_PASS room 6 wall side -1 climbs and mantles 0/悬廊西墩
+SMOKE_PASS room 6 wall side 1 climbs and mantles 0/悬廊东墩
+SMOKE_PASS room 6 wall side -1 climbs and mantles 0/悬廊东墩
+SMOKE_PASS room 6 lower route returns without ladder or teleport
+SMOKE_PASS room 6 attaches to wall deliberately
+SMOKE_PASS room 6 wall kick keeps air jump and away momentum
+SMOKE_PASS room 6 wall kick chains into double jump
+SMOKE_PASS room 6 mantle respects low ceiling
+SMOKE_PASS room 6 mantle approach respects exterior overhang
+SMOKE_PASS room 6 upper exploration reward exists or was collected on route
+SMOKE_PASS room 6 exploration reward boosts run attack once
+SMOKE_PASS room 6 collected reward cannot repeat
+SMOKE_PASS room 3 wall side 1 climbs and mantles 0/西渡水台
+SMOKE_PASS room 3 wall side -1 climbs and mantles 0/西渡水台
+SMOKE_PASS room 3 wall side 1 climbs and mantles 0/渡水中台
+SMOKE_PASS room 3 wall side -1 climbs and mantles 0/渡水中台
+SMOKE_PASS room 3 wall side 1 climbs and mantles 0/东渡水台
+SMOKE_PASS room 3 wall side -1 climbs and mantles 0/东渡水台
+SMOKE_PASS room 3 lower route returns without ladder or teleport
+SMOKE_PASS room 3 attaches to wall deliberately
+SMOKE_PASS room 3 wall kick keeps air jump and away momentum
+SMOKE_PASS room 3 wall kick chains into double jump
+SMOKE_PASS room 3 mantle respects low ceiling
+SMOKE_PASS room 3 mantle approach respects exterior overhang
+SMOKE_PASS room 3 upper exploration reward exists or was collected on route
+SMOKE_PASS room 3 exploration reward boosts run attack once
+SMOKE_PASS room 3 collected reward cannot repeat
+SMOKE_PASS room 5 wall side 1 climbs and mantles 0/书井西壁
+SMOKE_PASS room 5 wall side -1 climbs and mantles 0/书井西壁
+SMOKE_PASS room 5 wall side 1 climbs and mantles 0/书井东壁
+SMOKE_PASS room 5 wall side -1 climbs and mantles 0/书井东壁
+SMOKE_PASS room 5 lower route returns without ladder or teleport
+SMOKE_PASS room 5 attaches to wall deliberately
+SMOKE_PASS room 5 wall kick keeps air jump and away momentum
+SMOKE_PASS room 5 wall kick chains into double jump
+SMOKE_PASS room 5 mantle respects low ceiling
+SMOKE_PASS room 5 mantle approach respects exterior overhang
+SMOKE_PASS room 5 upper exploration reward exists or was collected on route
+SMOKE_PASS room 5 exploration reward boosts run attack once
+SMOKE_PASS room 5 collected reward cannot repeat
+SMOKE_PASS room 0 wall side 1 climbs and mantles 0/断拱攀墙柱
+SMOKE_PASS room 0 wall side -1 climbs and mantles 0/断拱攀墙柱
+SMOKE_PASS room 0 lower route returns without ladder or teleport
+SMOKE_PASS room 0 attaches to wall deliberately
+SMOKE_PASS room 0 wall kick keeps air jump and away momentum
+SMOKE_PASS room 0 wall kick chains into double jump
+SMOKE_PASS room 0 mantle respects low ceiling
+SMOKE_PASS room 0 mantle approach respects exterior overhang
+SMOKE_PASS room 0 upper exploration reward exists or was collected on route
+SMOKE_PASS room 0 exploration reward boosts run attack once
+SMOKE_PASS room 0 collected reward cannot repeat
+SMOKE_PASS room 7 wall side 1 climbs and mantles 0/阶庭二层
+SMOKE_PASS room 7 wall side -1 climbs and mantles 0/阶庭二层
+SMOKE_PASS room 7 wall side 1 climbs and mantles 0/阶庭主壁
+SMOKE_PASS room 7 wall side -1 climbs and mantles 0/阶庭主壁
+SMOKE_PASS room 7 lower route returns without ladder or teleport
+SMOKE_PASS room 7 attaches to wall deliberately
+SMOKE_PASS room 7 wall kick keeps air jump and away momentum
+SMOKE_PASS room 7 wall kick chains into double jump
+SMOKE_PASS room 7 mantle respects low ceiling
+SMOKE_PASS room 7 mantle approach respects exterior overhang
+SMOKE_PASS room 7 upper exploration reward exists or was collected on route
+SMOKE_PASS room 7 reward collected during traversal boosts attack once
+SMOKE_PASS room 2 wall side 1 climbs and mantles 0/悬钟双面塔
+SMOKE_PASS room 2 wall side -1 climbs and mantles 0/悬钟双面塔
+SMOKE_PASS room 2 lower route returns without ladder or teleport
+SMOKE_PASS room 2 attaches to wall deliberately
+SMOKE_PASS room 2 wall kick keeps air jump and away momentum
+SMOKE_PASS room 2 wall kick chains into double jump
+SMOKE_PASS room 2 mantle respects low ceiling
+SMOKE_PASS room 2 mantle approach respects exterior overhang
+SMOKE_PASS room 2 upper exploration reward exists or was collected on route
+SMOKE_PASS room 2 exploration reward boosts run attack once
+SMOKE_PASS room 2 collected reward cannot repeat
+SMOKE_PASS room 4 wall side 1 climbs and mantles 0/西桥塔
+SMOKE_PASS room 4 wall side -1 climbs and mantles 0/西桥塔
+SMOKE_PASS room 4 wall side 1 climbs and mantles 0/东桥塔
+SMOKE_PASS room 4 wall side -1 climbs and mantles 0/东桥塔
+SMOKE_PASS room 4 lower route returns without ladder or teleport
+SMOKE_PASS room 4 attaches to wall deliberately
+SMOKE_PASS room 4 wall kick keeps air jump and away momentum
+SMOKE_PASS room 4 wall kick chains into double jump
+SMOKE_PASS room 4 mantle respects low ceiling
+SMOKE_PASS room 4 mantle approach respects exterior overhang
+SMOKE_PASS room 4 upper exploration reward exists or was collected on route
+SMOKE_PASS room 4 reward collected during traversal boosts attack once
+SMOKE_PASS room 1 wall side 1 climbs and mantles 0/沉降西墙
+SMOKE_PASS room 1 wall side -1 climbs and mantles 0/沉降西墙
+SMOKE_PASS room 1 wall side 1 climbs and mantles 0/中央井壁
+SMOKE_PASS room 1 wall side -1 climbs and mantles 0/中央井壁
+SMOKE_PASS room 1 lower route returns without ladder or teleport
+SMOKE_PASS room 1 attaches to wall deliberately
+SMOKE_PASS room 1 wall kick keeps air jump and away momentum
+SMOKE_PASS room 1 wall kick chains into double jump
+SMOKE_PASS room 1 mantle respects low ceiling
+SMOKE_PASS room 1 mantle approach respects exterior overhang
+SMOKE_PASS room 1 upper exploration reward exists or was collected on route
+SMOKE_PASS room 1 exploration reward boosts run attack once
+SMOKE_PASS room 1 collected reward cannot repeat
+SMOKE_PASS all eight room families physically tested
+SMOKE_PASS wall climb cannot bypass locked gate
+SMOKE_PASS new run clears exploration boosts
+SMOKE_PASS air down jump starts fast plunge
+SMOKE_PASS buffered jump chains immediately after plunge landing
+SMOKE_PASS plunge deals one defense-adjusted impact
+SMOKE_PASS plunge does not give basic-attack SP
+SMOKE_PASS wider presentation camera
+SMOKE_PASS projectile atlas preserves original non-power-of-two size
+SMOKE_PASS props atlas preserves original non-power-of-two size
+SMOKE_PASS fireball sprite includes complete spherical head
+SMOKE_PASS background 1 keeps square source pixels in world space
+SMOKE_PASS background 2 keeps square source pixels in world space
+SMOKE_PASS background 3 keeps square source pixels in world space
+SMOKE_PASS background 4 keeps square source pixels in world space
+SMOKE_PASS background 5 keeps square source pixels in world space
+SMOKE_PASS background 6 keeps square source pixels in world space
+SMOKE_PASS all six industrial background layers use native tile scale
+PASS: 259 runtime assertions; current 0.7 Windows build.

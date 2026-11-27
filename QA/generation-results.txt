@@ -1,0 +1,1 @@
+PASS: 649136 assertions across 1,000 seeds. 1000 distinct layouts; 1000 encounter sets. Eight room types, seven enemies, lower corridor clearance/climbable obstacles, upper/lower rewards, supported clear spawns, ladder shafts, solid enclosure, deterministic replay, shared-junction guards and rewards verified. Traversal physics are checked separately in the Windows player.

@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-27",
+  "baseline": "E2 Lv90 / potential1 / trust0 / no module / M3",
+  "models": [
+    {
+      "key": "char_017_huang",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_017_huang/",
+      "file": "defaultskin/front/char_017_huang",
+      "pages": [
+        "char_017_huang.png"
+      ]
+    },
+    {
+      "key": "char_340_shwaz",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_340_shwaz/",
+      "file": "defaultskin/front/char_340_shwaz",
+      "pages": [
+        "char_340_shwaz.png"
+      ]
+    },
+    {
+      "key": "char_2013_cerber",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_2013_cerber/",
+      "file": "defaultskin/front/char_2013_cerber",
+      "pages": [
+        "char_2013_cerber.png"
+      ]
+    }
+  ],
+  "pages": [
+    "https://m.prts.wiki/w/%E7%85%8C",
+    "https://m.prts.wiki/w/%E9%BB%91",
+    "https://m.prts.wiki/w/%E5%88%BB%E4%BF%84%E6%9F%8F"
+  ],
+  "tableCrossCheck": "https://github.com/Kengxxiao/ArknightsGameData",
+  "preservedOriginalFour": true,
+  "preservedOriginalEnemies": true,
+  "previousCatalogSHA256": "e83d8a87fc28201aa1c5e4ea26e9d579a21fa560e7df5719f90aca1851cbf9ee",
+  "sourceHashes": {
+    "character_table.json": "4e5ff36c4ef7fee3e2bbf6cca077400bcbbace81034700c7c277d3a5efd5ee00",
+    "skill_table.json": "6a605982634b78554f70d19e975f7e35cebeb65e78fdc52da7c25a479be2388c"
+  },
+  "files": [
+    {
+      "file": "Assets/Resources/Models/char_017_huang/char_017_huang.png",
+      "bytes": 95967,
+      "sha256": "7582fad327b02a1bcbb95e46ca5cede835a1b06e57c0bba3da60f55540414e69"
+    },
+    {
+      "file": "Assets/Resources/Models/char_017_huang/model.atlas.txt",
+      "bytes": 9776,
+      "sha256": "264215c89992604bd393e29dd8c5bdd0f0d70991c54631b3ccb48d9c9137f757"
+    },
+    {
+      "file": "Assets/Resources/Models/char_017_huang/model.skel.bytes",
+      "bytes": 516279,
+      "sha256": "bddd47d64684a2b589640a0f919c2d3eb2e16bcf37146b3bc76be2a2014ab8f7"
+    },
+    {
+      "file": "Assets/Resources/Models/char_340_shwaz/char_340_shwaz.png",
+      "bytes": 139709,
+      "sha256": "d2e1658391cb0495d1f20152d9ea0d357c03ee3fc4a2c4c70a8d20c55e383f5c"
+    },
+    {
+      "file": "Assets/Resources/Models/char_340_shwaz/model.atlas.txt",
+      "bytes": 12877,
+      "sha256": "b971e75064e95f925b2c0f0b1be3a83fcff0e157b2c07bd4302de79df1be1028"
+    },
+    {
+      "file": "Assets/Resources/Models/char_340_shwaz/model.skel.bytes",
+      "bytes": 213012,
+      "sha256": "9caf86df9509198419d4e7c7c656768bd29a3c4301badbbb272d076e17a5c0d9"
+    },
+    {
+      "file": "Assets/Resources/Models/char_2013_cerber/char_2013_cerber.png",
+      "bytes": 109808,
+      "sha256": "a5b92ff7c3f038afada2a95540ad9edcf3e05ffb4c2cf273ea7dca6ff1b15bee"
+    },
+    {
+      "file": "Assets/Resources/Models/char_2013_cerber/model.atlas.txt",
+      "bytes": 9250,
+      "sha256": "322a1bea6c7766a1456403e1c7cfbc9ad499dc297c554d6b2199798efbfb4c3a"
+    },
+    {
+      "file": "Assets/Resources/Models/char_2013_cerber/model.skel.bytes",
+      "bytes": 201005,
+      "sha256": "bfc38924e0c779b8c23a14f060f88f2c8a51d46a8d1625a0c2db8fdbe343b6cd"
+    }
+  ]
+}

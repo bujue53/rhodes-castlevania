@@ -1,0 +1,17 @@
+V4_CAPTURE 19-armor-v4.png actor-height=14.8% of screen; camera-height=15.6
+V4_CAPTURE 21-v5-climb-3.png actor-height=19.5% of screen; camera-height=15.6
+V4_CAPTURE 21-v5-climb-2.png actor-height=18.6% of screen; camera-height=15.6
+V4_CAPTURE 21-v5-climb-1.png actor-height=18.8% of screen; camera-height=15.6
+V4_CAPTURE 21-v5-climb-0.png actor-height=18.8% of screen; camera-height=15.6
+V4_CAPTURE 13-world-0.png actor-height=16.3% of screen; camera-height=15.6
+V4_CAPTURE 22-background-after-0.png actor-height=16.3% of screen; camera-height=15.6
+V4_CAPTURE 13-world-1.png actor-height=16.4% of screen; camera-height=15.6
+V4_CAPTURE 22-background-after-1.png actor-height=16.4% of screen; camera-height=15.6
+V4_CAPTURE 13-world-2.png actor-height=17.2% of screen; camera-height=15.6
+V4_CAPTURE 22-background-after-2.png actor-height=17.2% of screen; camera-height=15.6
+V4_CAPTURE 14-bullet-v4.png actor-height=14.7% of screen; camera-height=15.6
+V4_CAPTURE 16-overload-v4.png actor-height=14.6% of screen; camera-height=15.6
+V4_CAPTURE 15-fireball-v4.png actor-height=16.4% of screen; camera-height=15.6
+V4_CAPTURE 17-volcano-v4.png actor-height=17.0% of screen; camera-height=15.6
+V4_CAPTURE 18-flame-impact-v4.png actor-height=16.9% of screen; camera-height=15.6
+Background source pixel aspect verified in all three biomes; camera height stays 15.6 world units.

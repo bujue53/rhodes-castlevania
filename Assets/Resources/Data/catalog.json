@@ -1,0 +1,839 @@
+{
+  "operators": [
+    {
+      "id": "char_172_svrash",
+      "name": "银灰",
+      "job": "近卫",
+      "branch": "领主",
+      "color": "#92D5F0",
+      "hp": 2560,
+      "attack": 713,
+      "defense": 397,
+      "resistance": 10.0,
+      "interval": 1.3,
+      "talents": [
+        {
+          "name": "领袖",
+          "description": "攻击力+10%，编入队伍时所有我方单位的再部署时间-10%"
+        },
+        {
+          "name": "鹰眼视觉",
+          "description": "攻击范围内敌人的隐匿效果失效"
+        }
+      ],
+      "skills": [
+        {
+          "name": "强力击·γ型",
+          "cost": 2,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": true,
+          "automatic": true,
+          "charges": 1,
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 2.9
+            }
+          ]
+        },
+        {
+          "name": "雪境生存法则",
+          "cost": 5,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "def",
+              "value": 1.0
+            },
+            {
+              "key": "hp_recovery_per_sec_by_max_hp_ratio",
+              "value": 0.06
+            }
+          ]
+        },
+        {
+          "name": "真银斩",
+          "cost": 90,
+          "initial": 75,
+          "duration": 30.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "def",
+              "value": -0.7
+            },
+            {
+              "key": "atk",
+              "value": 2.0
+            },
+            {
+              "key": "attack@max_target",
+              "value": 6.0
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E9%93%B6%E7%81%B0"
+    },
+    {
+      "id": "char_103_angel",
+      "name": "能天使",
+      "job": "狙击",
+      "branch": "速射手",
+      "color": "#EEA76D",
+      "hp": 1673,
+      "attack": 540,
+      "defense": 161,
+      "resistance": 0.0,
+      "interval": 1.0,
+      "talents": [
+        {
+          "name": "快速弹匣",
+          "description": "攻击速度+12"
+        },
+        {
+          "name": "天使的祝福",
+          "description": "攻击力+6%，生命上限+10%。置入战场后这个效果会同样赋予给一名随机友方单位"
+        }
+      ],
+      "skills": [
+        {
+          "name": "冲锋模式",
+          "cost": 4,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": true,
+          "automatic": true,
+          "charges": 1,
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 1.45
+            },
+            {
+              "key": "times",
+              "value": 3.0
+            }
+          ]
+        },
+        {
+          "name": "扫射模式",
+          "cost": 35,
+          "initial": 25,
+          "duration": 15.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "attack@atk_scale",
+              "value": 1.25
+            },
+            {
+              "key": "attack@times",
+              "value": 4.0
+            }
+          ]
+        },
+        {
+          "name": "过载模式",
+          "cost": 30,
+          "initial": 20,
+          "duration": 15.0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 1,
+          "values": [
+            {
+              "key": "attack@atk_scale",
+              "value": 1.1
+            },
+            {
+              "key": "attack@times",
+              "value": 5.0
+            },
+            {
+              "key": "base_attack_time",
+              "value": -0.11
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E8%83%BD%E5%A4%A9%E4%BD%BF"
+    },
+    {
+      "id": "char_180_amgoat",
+      "name": "艾雅法拉",
+      "job": "术士",
+      "branch": "中坚术师",
+      "color": "#E78592",
+      "hp": 1743,
+      "attack": 645,
+      "defense": 122,
+      "resistance": 20.0,
+      "interval": 1.6,
+      "talents": [
+        {
+          "name": "炎息",
+          "description": "在场时，所有友方【术师】职业干员的攻击力+14%"
+        },
+        {
+          "name": "乱火",
+          "description": "部署后立即随机获得7~15点技力"
+        }
+      ],
+      "skills": [
+        {
+          "name": "二重咏唱",
+          "cost": 35,
+          "initial": 25,
+          "duration": 25.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "amgoat_s_1[a].attack_speed",
+              "value": 60.0
+            },
+            {
+              "key": "amgoat_s_1[b].attack_speed",
+              "value": 60.0
+            },
+            {
+              "key": "amgoat_s_1[b].atk",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "name": "点燃",
+          "cost": 5,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 3,
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 1.85
+            },
+            {
+              "key": "atk_scale_2",
+              "value": 1.85
+            },
+            {
+              "key": "fk",
+              "value": 3.7
+            },
+            {
+              "key": "ct",
+              "value": 3.0
+            },
+            {
+              "key": "duration",
+              "value": 6.0
+            },
+            {
+              "key": "magic_resistance",
+              "value": -0.25
+            }
+          ]
+        },
+        {
+          "name": "火山",
+          "cost": 80,
+          "initial": 55,
+          "duration": 15.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "atk",
+              "value": 1.3
+            },
+            {
+              "key": "base_attack_time",
+              "value": -1.1
+            },
+            {
+              "key": "attack@max_target",
+              "value": 6.0
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89"
+    },
+    {
+      "id": "char_400_weedy",
+      "name": "温蒂",
+      "job": "特种",
+      "branch": "推击手",
+      "color": "#7BDFBF",
+      "hp": 2133,
+      "attack": 677,
+      "defense": 394,
+      "resistance": 0.0,
+      "interval": 1.2,
+      "talents": [
+        {
+          "name": "工程蓄水炮",
+          "description": "可以使用一个持续20秒的蓄水炮，能攻击单个敌人并将其小力度地推开"
+        },
+        {
+          "name": "蓄水炮强化",
+          "description": "蓄水炮普通攻击和技能的推力增加一级，且在温蒂周围4格内时令其每3秒获得1点技力"
+        }
+      ],
+      "skills": [
+        {
+          "name": "炮管敲击",
+          "cost": 5,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 1,
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 1.5
+            },
+            {
+              "key": "force",
+              "value": 2.0
+            },
+            {
+              "key": "stun",
+              "value": 1.2
+            }
+          ]
+        },
+        {
+          "name": "水炮模式",
+          "cost": 70,
+          "initial": 0,
+          "duration": 0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 1,
+          "values": [
+            {
+              "key": "atk",
+              "value": 2.0
+            },
+            {
+              "key": "ability_range_forward_extend",
+              "value": 2.0
+            },
+            {
+              "key": "base_attack_time",
+              "value": 2.2
+            },
+            {
+              "key": "base_force_level",
+              "value": 1.0
+            }
+          ]
+        },
+        {
+          "name": "液氮大炮",
+          "cost": 33,
+          "initial": 20,
+          "duration": 0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "values": [
+            {
+              "key": "force",
+              "value": 3.0
+            },
+            {
+              "key": "stun",
+              "value": 0.0
+            },
+            {
+              "key": "atk_scale",
+              "value": 3.5
+            },
+            {
+              "key": "duration",
+              "value": 8.0
+            },
+            {
+              "key": "dist",
+              "value": 1.0
+            },
+            {
+              "key": "value",
+              "value": 1200.0
+            },
+            {
+              "key": "interval",
+              "value": 0.066
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E6%B8%A9%E8%92%82"
+    },
+    {
+      "id": "char_017_huang",
+      "name": "煌",
+      "job": "近卫",
+      "branch": "强攻手",
+      "color": "#ED9B63",
+      "hp": 2821,
+      "attack": 765,
+      "defense": 370,
+      "resistance": 0.0,
+      "interval": 1.2,
+      "talents": [
+        {
+          "name": "紧急除颤",
+          "description": "在生命值低于25%时，仅一次回复50%的生命值并在6秒内使生命值不低于50%",
+          "values": [
+            {
+              "key": "hp_ratio",
+              "value": 0.25
+            },
+            {
+              "key": "huang_t_1[heal].hp_ratio",
+              "value": 0.5
+            },
+            {
+              "key": "huang_t_1[lock].min_hp_ratio",
+              "value": 0.5
+            },
+            {
+              "key": "huang_t_1[lock].duration",
+              "value": 6.0
+            }
+          ]
+        },
+        {
+          "name": "严酷训练",
+          "description": "在战场停留15秒后获得抵抗",
+          "values": [
+            {
+              "key": "one_minus_status_resistance",
+              "value": -0.5
+            },
+            {
+              "key": "interval",
+              "value": 15.0
+            }
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "name": "强力击·γ型",
+          "cost": 2,
+          "initial": 0,
+          "duration": 0,
+          "rawDuration": 0.0,
+          "attackRecovery": true,
+          "automatic": true,
+          "charges": 1,
+          "description": "下次攻击的攻击力提高至{atk_scale:0%}",
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 2.9
+            }
+          ]
+        },
+        {
+          "name": "链锯延伸模块",
+          "cost": 70,
+          "initial": 0,
+          "duration": 0,
+          "rawDuration": -1.0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 1,
+          "description": "攻击力+{atk:0%}，防御力+{def:0%}，攻击距离加长\\n持续时间无限",
+          "values": [
+            {
+              "key": "atk",
+              "value": 1.0
+            },
+            {
+              "key": "def",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "name": "沸腾爆裂",
+          "cost": 35,
+          "initial": 25,
+          "duration": 10.0,
+          "rawDuration": 10.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "description": "技能开启后，攻击力和防御力逐渐增至+{atk:0%}并对前方一格内的敌方单位进行切割。技能结束时对附近所有敌人造成此时攻击力{damage_by_atk_scale:0%}的物理伤害，自己流失{hp_ratio:0%}的生命值",
+          "values": [
+            {
+              "key": "atk",
+              "value": 0.8
+            },
+            {
+              "key": "def",
+              "value": 0.8
+            },
+            {
+              "key": "hp_ratio",
+              "value": 0.25
+            },
+            {
+              "key": "damage_by_atk_scale",
+              "value": 4.0
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E7%85%8C"
+    },
+    {
+      "id": "char_340_shwaz",
+      "name": "黑",
+      "job": "狙击",
+      "branch": "重射手",
+      "color": "#9FA7C2",
+      "hp": 1833,
+      "attack": 840,
+      "defense": 225,
+      "resistance": 0.0,
+      "interval": 1.6,
+      "talents": [
+        {
+          "name": "破甲箭头",
+          "description": "攻击时，20%几率当次攻击的攻击力提升至160%，并使命中目标的防御力下降20%，持续5秒",
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 1.6
+            },
+            {
+              "key": "def",
+              "value": -0.2
+            },
+            {
+              "key": "prob",
+              "value": 0.2
+            },
+            {
+              "key": "defdown_duration",
+              "value": 5.0
+            }
+          ]
+        },
+        {
+          "name": "交叉火力",
+          "description": "场上存在黑和另外至少一名【狙击】干员时，所有【狙击】干员的攻击力+8%",
+          "values": [
+            {
+              "key": "atk",
+              "value": 0.08
+            }
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "name": "强弩",
+          "cost": 3,
+          "initial": 0,
+          "duration": 0,
+          "rawDuration": 0.0,
+          "attackRecovery": true,
+          "automatic": true,
+          "charges": 1,
+          "description": "下一次攻击的攻击力提高至{atk_scale:0%}，且天赋发动概率提高至{talent@prob:0%}",
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 2.2
+            },
+            {
+              "key": "talent@prob",
+              "value": 0.8
+            }
+          ]
+        },
+        {
+          "name": "暮眼锐瞳",
+          "cost": 30,
+          "initial": 20,
+          "duration": 40.0,
+          "rawDuration": 40.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "description": "攻击力+{atk:0%}，天赋的发动概率提高至{talent@prob:0%}",
+          "values": [
+            {
+              "key": "atk",
+              "value": 1.3
+            },
+            {
+              "key": "talent@prob",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "name": "战术的终结",
+          "cost": 25,
+          "initial": 12,
+          "duration": 25.0,
+          "rawDuration": 25.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "description": "攻击范围改为前方4格，攻击间隔略微增大，攻击力+{atk:0%}，天赋的发动概率提高至{talent@prob:0%}",
+          "values": [
+            {
+              "key": "atk",
+              "value": 1.8
+            },
+            {
+              "key": "base_attack_time",
+              "value": 0.4
+            },
+            {
+              "key": "talent@prob",
+              "value": 1.0
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E9%BB%91"
+    },
+    {
+      "id": "char_2013_cerber",
+      "name": "刻俄柏",
+      "job": "术士",
+      "branch": "中坚术师",
+      "color": "#E7C56E",
+      "hp": 1565,
+      "attack": 667,
+      "defense": 128,
+      "resistance": 20.0,
+      "interval": 1.6,
+      "talents": [
+        {
+          "name": "剥壳",
+          "description": "攻击时对目标额外造成相当于其防御力40%的法术伤害",
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "name": "独行长路",
+          "description": "当周围四格内没有其他友方单位时，攻击力+8%，攻击速度+8",
+          "values": [
+            {
+              "key": "atk",
+              "value": 0.08
+            },
+            {
+              "key": "attack_speed",
+              "value": 8.0
+            }
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "name": "“很冰的斧”",
+          "cost": 6,
+          "initial": 0,
+          "duration": 0,
+          "rawDuration": -1.0,
+          "attackRecovery": false,
+          "automatic": true,
+          "charges": 3,
+          "description": "下次攻击的攻击力提升至{atk_scale:0%}，优先攻击没有被阻挡的目标，并令目标束缚{duration}秒\\n可充能{cnt}次",
+          "values": [
+            {
+              "key": "atk_scale",
+              "value": 2.1
+            },
+            {
+              "key": "duration",
+              "value": 3.0
+            },
+            {
+              "key": "cnt",
+              "value": 3.0
+            }
+          ]
+        },
+        {
+          "name": "“很热的刀”",
+          "cost": 40,
+          "initial": 25,
+          "duration": 40.0,
+          "rawDuration": 40.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "description": "攻击间隔超大幅度缩短，优先攻击防御力最高的目标",
+          "values": [
+            {
+              "key": "base_attack_time",
+              "value": 0.33
+            }
+          ]
+        },
+        {
+          "name": "“很重的枪”",
+          "cost": 80,
+          "initial": 55,
+          "duration": 60.0,
+          "rawDuration": 60.0,
+          "attackRecovery": false,
+          "automatic": false,
+          "charges": 1,
+          "description": "攻击范围扩大，攻击力+{atk:0%}，伤害类型变为物理，优先攻击防御力最低的目标，并令其失去特殊能力{attack@silence}秒",
+          "values": [
+            {
+              "key": "atk",
+              "value": 2.1
+            },
+            {
+              "key": "attack@silence",
+              "value": 5.0
+            }
+          ]
+        }
+      ],
+      "source": "https://m.prts.wiki/w/%E5%88%BB%E4%BF%84%E6%9F%8F"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_1002_nsabr",
+      "name": "士兵",
+      "hp": 1650,
+      "attack": 200,
+      "defense": 100,
+      "resistance": 0.0,
+      "interval": 2.0,
+      "speed": 1.1,
+      "weight": 1,
+      "ranged": false,
+      "arts": false,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E5%A3%AB%E5%85%B5"
+    },
+    {
+      "id": "enemy_1003_ncbow",
+      "name": "弩手",
+      "hp": 1400,
+      "attack": 240,
+      "defense": 100,
+      "resistance": 0.0,
+      "interval": 2.4,
+      "speed": 0.9,
+      "weight": 1,
+      "ranged": true,
+      "arts": false,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E5%BC%A9%E6%89%8B"
+    },
+    {
+      "id": "enemy_1011_wizard",
+      "name": "术师",
+      "hp": 1600,
+      "attack": 200,
+      "defense": 50,
+      "resistance": 50.0,
+      "interval": 4.0,
+      "speed": 0.8,
+      "weight": 1,
+      "ranged": true,
+      "arts": true,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E6%9C%AF%E5%B8%88"
+    },
+    {
+      "id": "enemy_1006_shield",
+      "name": "重装防御者",
+      "hp": 6000,
+      "attack": 600,
+      "defense": 800,
+      "resistance": 0.0,
+      "interval": 2.6,
+      "speed": 0.75,
+      "weight": 3,
+      "ranged": false,
+      "arts": false,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E8%80%85"
+    },
+    {
+      "id": "enemy_1033_handax",
+      "name": "伐木机",
+      "hp": 8000,
+      "attack": 750,
+      "defense": 80,
+      "resistance": 30.0,
+      "interval": 3.3,
+      "speed": 0.75,
+      "weight": 3,
+      "ranged": false,
+      "arts": false,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E4%BC%90%E6%9C%A8%E6%9C%BA"
+    },
+    {
+      "id": "enemy_1019_jshoot",
+      "name": "隐形弩手",
+      "hp": 1800,
+      "attack": 260,
+      "defense": 100,
+      "resistance": 20.0,
+      "interval": 2.7,
+      "speed": 0.9,
+      "weight": 1,
+      "ranged": true,
+      "arts": false,
+      "invisible": true,
+      "source": "https://m.prts.wiki/w/%E9%9A%90%E5%BD%A2%E5%BC%A9%E6%89%8B"
+    },
+    {
+      "id": "enemy_1006_shield_2",
+      "name": "重装防御组长",
+      "hp": 10000,
+      "attack": 600,
+      "defense": 1000,
+      "resistance": 0.0,
+      "interval": 2.6,
+      "speed": 0.75,
+      "weight": 3,
+      "ranged": false,
+      "arts": false,
+      "invisible": false,
+      "source": "https://m.prts.wiki/w/%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E7%BB%84%E9%95%BF"
+    }
+  ]
+}

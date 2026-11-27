@@ -1,0 +1,356 @@
+[
+  {
+    "id": "char_017_huang",
+    "version": "3.8.99",
+    "animations": [
+      {
+        "name": "Attack",
+        "duration": 1,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.33333334
+          }
+        ]
+      },
+      {
+        "name": "Attack_Down",
+        "duration": 1,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.33333334
+          }
+        ]
+      },
+      {
+        "name": "Default",
+        "duration": 0,
+        "events": []
+      },
+      {
+        "name": "Die",
+        "duration": 1,
+        "events": []
+      },
+      {
+        "name": "Idle",
+        "duration": 2,
+        "events": []
+      },
+      {
+        "name": "Skill_1",
+        "duration": 1.2666667,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.6
+          }
+        ]
+      },
+      {
+        "name": "Skill_1_Begin",
+        "duration": 1.4,
+        "events": []
+      },
+      {
+        "name": "Skill_1_Die",
+        "duration": 1,
+        "events": []
+      },
+      {
+        "name": "Skill_1_Down",
+        "duration": 1.2666667,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.6
+          }
+        ]
+      },
+      {
+        "name": "Skill_1_Idle",
+        "duration": 2,
+        "events": []
+      },
+      {
+        "name": "Skill_2_Begin",
+        "duration": 1.4,
+        "events": []
+      },
+      {
+        "name": "Skill_2_Down_Begin",
+        "duration": 1.4,
+        "events": []
+      },
+      {
+        "name": "Skill_2_Loop",
+        "duration": 0.4,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0
+          }
+        ]
+      },
+      {
+        "name": "Skill_2_Loop_Down",
+        "duration": 0.4,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0
+          }
+        ]
+      },
+      {
+        "name": "Skill_2_Loop_Down_End",
+        "duration": 3,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.33333334
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.56666666
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.73333335
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.9
+          },
+          {
+            "name": "OnAttack",
+            "time": 1.4666667
+          },
+          {
+            "name": "OnAttack",
+            "time": 1.7
+          },
+          {
+            "name": "OnAttack",
+            "time": 2
+          }
+        ]
+      },
+      {
+        "name": "Skill_2_Loop_End",
+        "duration": 3,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.33333334
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.56666666
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.73333335
+          },
+          {
+            "name": "OnAttack",
+            "time": 0.9
+          },
+          {
+            "name": "OnAttack",
+            "time": 1.4666667
+          },
+          {
+            "name": "OnAttack",
+            "time": 1.7
+          },
+          {
+            "name": "OnAttack",
+            "time": 2
+          }
+        ]
+      },
+      {
+        "name": "Start",
+        "duration": 1,
+        "events": [
+          {
+            "name": "OnStart",
+            "time": 0.16666667
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "char_340_shwaz",
+    "version": "3.8.99",
+    "animations": [
+      {
+        "name": "Attack_Begin",
+        "duration": 0.23333333,
+        "events": []
+      },
+      {
+        "name": "Attack_End",
+        "duration": 0.23333333,
+        "events": []
+      },
+      {
+        "name": "Attack_Loop",
+        "duration": 1.6,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.033333335
+          }
+        ]
+      },
+      {
+        "name": "Default",
+        "duration": 0,
+        "events": []
+      },
+      {
+        "name": "Die",
+        "duration": 1,
+        "events": []
+      },
+      {
+        "name": "Idle",
+        "duration": 4,
+        "events": []
+      },
+      {
+        "name": "Skill_Begin",
+        "duration": 0.23333333,
+        "events": []
+      },
+      {
+        "name": "Skill_End",
+        "duration": 0.23333333,
+        "events": []
+      },
+      {
+        "name": "Skill_Idle",
+        "duration": 4,
+        "events": []
+      },
+      {
+        "name": "Skill_Loop",
+        "duration": 1.8333334,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.033333335
+          }
+        ]
+      },
+      {
+        "name": "Start",
+        "duration": 1,
+        "events": [
+          {
+            "name": "OnStart",
+            "time": 0.16666667
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "char_2013_cerber",
+    "version": "3.8.99",
+    "animations": [
+      {
+        "name": "Attack",
+        "duration": 1.6,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.7
+          }
+        ]
+      },
+      {
+        "name": "Default",
+        "duration": 0,
+        "events": []
+      },
+      {
+        "name": "Die",
+        "duration": 1,
+        "events": []
+      },
+      {
+        "name": "Idle",
+        "duration": 3.2,
+        "events": []
+      },
+      {
+        "name": "Skill_1",
+        "duration": 1.6,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.96666664
+          }
+        ]
+      },
+      {
+        "name": "Skill_2_Begin",
+        "duration": 0.33333334,
+        "events": []
+      },
+      {
+        "name": "Skill_2_End",
+        "duration": 0.33333334,
+        "events": []
+      },
+      {
+        "name": "Skill_2_Idle",
+        "duration": 1,
+        "events": []
+      },
+      {
+        "name": "Skill_2_Loop",
+        "duration": 0.6333333,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.23333333
+          }
+        ]
+      },
+      {
+        "name": "Skill_3",
+        "duration": 1.6,
+        "events": [
+          {
+            "name": "OnAttack",
+            "time": 0.96666664
+          }
+        ]
+      },
+      {
+        "name": "Start",
+        "duration": 1,
+        "events": [
+          {
+            "name": "OnStart",
+            "time": 0.16666667
+          }
+        ]
+      }
+    ]
+  }
+]

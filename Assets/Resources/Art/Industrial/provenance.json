@@ -1,0 +1,242 @@
+{
+  "title": "Original mobile industrial facility / v0.7",
+  "generator": "Tools/generate_industrial_art.py",
+  "source_type": "original code-generated geometric bitmap artwork",
+  "source_images": [],
+  "notes": "No official Arknights environment images or third-party artwork copied. Pillow bundled font; original composition and geometry. V4 combat effect atlases and original PRTS operator assets remain separate.",
+  "pixels_per_unit": 64,
+  "files": {
+    "background_0.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "opaque far layer / seamless 24 x 12 units",
+      "sha256": "bc9c41f6c3ca4c7ebf5f855d2d96e37af218923b080aaacf02c9363ffc476418"
+    },
+    "equipment_0.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "transparent equipment layer / seamless 24 x 12 units",
+      "sha256": "dd77b9601a73c76d7f8b593a2388ae4a809fa969174ae5ac76621c45524649f6"
+    },
+    "panel_0.png": {
+      "size": [
+        256,
+        128
+      ],
+      "kind": "structural wall tile / 4 x 2 units",
+      "sha256": "471ac5c8718b6f3b7a7be4a008909126035e50eb9753f53410a8d0b348bfd1de"
+    },
+    "cap_0.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "solid grab edge / 4 x 0.5 units",
+      "sha256": "1361acd7aa9d3faaab9b20df6c11387b176629dcfe70cc6cf631cc6a0274ea03"
+    },
+    "walkway_0.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "one-way grated catwalk / striped drop edge",
+      "sha256": "f2e49dcda2086dd48e7736484dfdcec66291da9de0c8916b17540961dc94b2cb"
+    },
+    "sign_0.png": {
+      "size": [
+        384,
+        96
+      ],
+      "kind": "functional zone signage / 4:1 aspect",
+      "sha256": "8b8d53740c4cb653bc6d2ece42f630d236bafe9f9d4630781cd02d01e16b031c"
+    },
+    "background_1.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "opaque far layer / seamless 24 x 12 units",
+      "sha256": "3936f57864b548a9104078c051f8668d9014f5a36a6e603366cae4f340561bb7"
+    },
+    "equipment_1.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "transparent equipment layer / seamless 24 x 12 units",
+      "sha256": "60576ea14982c09422aa427623b1ac2e68225820195f0f8e12b36018e26fc215"
+    },
+    "panel_1.png": {
+      "size": [
+        256,
+        128
+      ],
+      "kind": "structural wall tile / 4 x 2 units",
+      "sha256": "966d27273e256c08ad9befe20b3e619b0405c0b74a47ae8a9d2dc7ba2f6badea"
+    },
+    "cap_1.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "solid grab edge / 4 x 0.5 units",
+      "sha256": "1361acd7aa9d3faaab9b20df6c11387b176629dcfe70cc6cf631cc6a0274ea03"
+    },
+    "walkway_1.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "one-way grated catwalk / striped drop edge",
+      "sha256": "3df12408e71b241c6c6720035842be46b07907d894bd238dbb9c295f8b44aa35"
+    },
+    "sign_1.png": {
+      "size": [
+        384,
+        96
+      ],
+      "kind": "functional zone signage / 4:1 aspect",
+      "sha256": "39df25f0ad4449aca362094a4a5bdc261ba9cf3b9ac0a48501a62f00a64f23ee"
+    },
+    "background_2.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "opaque far layer / seamless 24 x 12 units",
+      "sha256": "a0047afc5b51696a20f78dbe8c1245fa6a4b682c48d1c14e6761a388b2a68572"
+    },
+    "equipment_2.png": {
+      "size": [
+        1536,
+        768
+      ],
+      "kind": "transparent equipment layer / seamless 24 x 12 units",
+      "sha256": "c77f07925598d017339763059b99cd177d22138c8e688839a7bdcfcfcbc2a483"
+    },
+    "panel_2.png": {
+      "size": [
+        256,
+        128
+      ],
+      "kind": "structural wall tile / 4 x 2 units",
+      "sha256": "13696d1e27d3adc42a4a5c746bb219c376f7c5d02cff99bbeee4b7ed3867cafb"
+    },
+    "cap_2.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "solid grab edge / 4 x 0.5 units",
+      "sha256": "1361acd7aa9d3faaab9b20df6c11387b176629dcfe70cc6cf631cc6a0274ea03"
+    },
+    "walkway_2.png": {
+      "size": [
+        256,
+        32
+      ],
+      "kind": "one-way grated catwalk / striped drop edge",
+      "sha256": "432dfbd2cd8565c4f41b302ee9b895bc7fa3c9a7dd31192ba45f33ab4134fa46"
+    },
+    "sign_2.png": {
+      "size": [
+        384,
+        96
+      ],
+      "kind": "functional zone signage / 4:1 aspect",
+      "sha256": "34c0077ecddd7aa290d8bf7dcd0d52371d54a17d4ffa749ac182eb33b006492c"
+    },
+    "crate.png": {
+      "size": [
+        160,
+        180
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "406e512ee7ca5df40d2fcbd139fdde7f0c829f58fc14373d409ae2383a46ab69"
+    },
+    "canister.png": {
+      "size": [
+        112,
+        200
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "06caae54aa12eaf1cfef9ef7bd9f66e39e387d0bb93bfec0b7cedfd426a2bffd"
+    },
+    "lamp.png": {
+      "size": [
+        192,
+        80
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "ad504bcf989a852ab4e27f10c01ba47ba5d3a24b852b6502b06be4c76a826380"
+    },
+    "medical.png": {
+      "size": [
+        128,
+        256
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "72a3905513976b372a348a97a97f2fafda85f21d82458bfb26aae9ad7e65911b"
+    },
+    "pipes.png": {
+      "size": [
+        96,
+        256
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "ad46125499c36b6d45a63b5d505d57f0060c888da3d39fb64f1cf2b4158e0217"
+    },
+    "cable-tray.png": {
+      "size": [
+        256,
+        64
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "dfb19477d5306846cbd75982ec5f6180705b0ed71e70ee5f22665f97bdb942ec"
+    },
+    "cabinet.png": {
+      "size": [
+        144,
+        256
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "5f198fafdc68c8a949f4b39eebc253347372f8c1bc8fd75817c08a9365bf49cd"
+    },
+    "bracket.png": {
+      "size": [
+        128,
+        128
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "90490ed18d955668ec8a2c60f01ec33e3c6e3ee2e41420e503541d915d5ca3b8"
+    },
+    "transport-exit.png": {
+      "size": [
+        256,
+        384
+      ],
+      "kind": "original industrial equipment / uniform scale",
+      "sha256": "76a9e2542bcb2f3ad89640c8d4f119159c328ad608b74ea6ce65f40985b1e948"
+    },
+    "shutter.png": {
+      "size": [
+        64,
+        64
+      ],
+      "kind": "industrial locked gate / 1 x 1 unit tiled",
+      "sha256": "7482f6e4638922080083a7a3b643c02f63c1c1ee3956a8f6c9b79a1b4dbab2c8"
+    },
+    "depth-shade.png": {
+      "size": [
+        8,
+        128
+      ],
+      "kind": "procedural structural depth overlay",
+      "sha256": "bd830b533f17d58fa1abea436eff1e65a5cea1ef8585efb56cfa6c81f1d31281"
+    }
+  }
+}

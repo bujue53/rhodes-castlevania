@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-23",
+  "baseline": "E2 Lv90 / potential 1 / trust 0 / no module / skill M3",
+  "pages": [
+    "https://m.prts.wiki/w/%E9%93%B6%E7%81%B0",
+    "https://m.prts.wiki/w/%E8%83%BD%E5%A4%A9%E4%BD%BF",
+    "https://m.prts.wiki/w/%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89",
+    "https://m.prts.wiki/w/%E6%B8%A9%E8%92%82",
+    "https://m.prts.wiki/w/%E5%A3%AB%E5%85%B5",
+    "https://m.prts.wiki/w/%E5%BC%A9%E6%89%8B",
+    "https://m.prts.wiki/w/%E6%9C%AF%E5%B8%88",
+    "https://m.prts.wiki/w/%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E8%80%85",
+    "https://m.prts.wiki/w/%E4%BC%90%E6%9C%A8%E6%9C%BA",
+    "https://m.prts.wiki/w/%E9%9A%90%E5%BD%A2%E5%BC%A9%E6%89%8B",
+    "https://m.prts.wiki/w/%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E7%BB%84%E9%95%BF"
+  ],
+  "models": [
+    {
+      "key": "char_172_svrash",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_172_svrash/",
+      "file": "defaultskin/front/char_172_svrash",
+      "pages": [
+        "char_172_svrash.png"
+      ]
+    },
+    {
+      "key": "char_103_angel",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_103_angel/",
+      "file": "defaultskin/front/char_103_angel",
+      "pages": [
+        "char_103_angel.png"
+      ]
+    },
+    {
+      "key": "char_180_amgoat",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_180_amgoat/",
+      "file": "defaultskin/front/char_180_amgoat",
+      "pages": [
+        "char_180_amgoat.png"
+      ]
+    },
+    {
+      "key": "char_400_weedy",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/char_400_weedy/",
+      "file": "defaultskin/front/char_400_weedy",
+      "pages": [
+        "char_400_weedy.png"
+      ]
+    },
+    {
+      "key": "enemy_1002_nsabr",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1002_nsabr/",
+      "file": "enemy_1002_nsabr",
+      "pages": [
+        "enemy_1002_nsabr.png"
+      ]
+    },
+    {
+      "key": "enemy_1003_ncbow",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1003_ncbow/",
+      "file": "enemy_1003_ncbow",
+      "pages": [
+        "enemy_1003_ncbow.png"
+      ]
+    },
+    {
+      "key": "enemy_1011_wizard",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1011_wizard/",
+      "file": "enemy_1011_wizard",
+      "pages": [
+        "enemy_1011_wizard.png"
+      ]
+    },
+    {
+      "key": "enemy_1006_shield",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1006_shield/",
+      "file": "enemy_1006_shield",
+      "pages": [
+        "enemy_1006_shield.png"
+      ]
+    },
+    {
+      "key": "enemy_1033_handax",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1033_handax/",
+      "file": "enemy_1033_handax",
+      "pages": [
+        "enemy_1033_handax.png"
+      ]
+    },
+    {
+      "key": "enemy_1019_jshoot",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1019_jshoot/",
+      "file": "enemy_1019_jshoot",
+      "pages": [
+        "enemy_1019_jshoot.png"
+      ]
+    },
+    {
+      "key": "enemy_1006_shield_2",
+      "prefix": "https://torappu.prts.wiki/assets/enemy_spine/enemy_1006_shield_2/",
+      "file": "enemy_1006_shield_2",
+      "pages": [
+        "enemy_1006_shield_2.png"
+      ]
+    },
+    {
+      "key": "token_10009_weedy_cannon",
+      "prefix": "https://torappu.prts.wiki/assets/char_spine/token_10009_weedy_cannon/",
+      "file": "defaultskin/back/token_10009_weedy_cannon",
+      "pages": [
+        "token_10009_weedy_cannon.png"
+      ]
+    }
+  ],
+  "tableCrossCheck": "https://github.com/Kengxxiao/ArknightsGameData"
+}

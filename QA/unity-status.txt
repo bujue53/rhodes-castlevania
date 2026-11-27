@@ -1,0 +1,3 @@
+Unity 2022.3.62f3c1 / Windows x64 / version0.7
+Build succeeded; current player runtime acceptance PASS.
+259 runtime assertions. Industrial6layer tile aspect verified; all8room families tested.

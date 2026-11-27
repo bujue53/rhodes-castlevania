@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/ThirdParty/Spine/**/*.cs" />
+    <Compile Include="../Assets/Scripts/CombatRules.cs" />
+    <Compile Include="../Assets/Scripts/LevelLayout.cs" />
+    <Compile Include="../Assets/Scripts/RunGenerator.cs" />
+    <Compile Include="../Assets/Scripts/RunRelics.cs" />
+    <Compile Include="RunGenerationTests.cs" />
+    <Compile Include="OfflineTests.cs" />
+    <Compile Include="OperatorRulesTests.cs" />
+    <Compile Include="../Assets/Scripts/OperatorRules.cs" />
+  </ItemGroup>
+</Project>

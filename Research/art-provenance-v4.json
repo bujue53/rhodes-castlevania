@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "tool": "built-in image_gen",
+  "prompts": "Tools/ART-PROMPTS-V4.md",
+  "reference": "User-supplied Dead Cells screenshot, composition/scale reference only, not distributed as art",
+  "assets": [
+    {
+      "path": "Assets/Resources/Art/V4/environment-atlas.png",
+      "sha256": "152300f31a5068063da0253111ea9459331846154045c3511c829f95716373ab"
+    },
+    {
+      "path": "Assets/Resources/Art/V4/projectile-atlas.png",
+      "sha256": "9a8aff2a03f33e642abb89aded62d9303675224c0d7529694968ba287866a625"
+    },
+    {
+      "path": "Assets/Resources/Art/V4/props-atlas.png",
+      "sha256": "7d8a5fbc8d9e394c4eef59fe90c45cdefec81a36e6814f41637d4f762c3d79c1"
+    }
+  ],
+  "nativeTextureSource": "Tools/make_detail_art.py",
+  "operatorEnemyModels": "Unmodified PRTS original Spine assets; smaller display scale only"
+}

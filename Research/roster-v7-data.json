@@ -1,0 +1,606 @@
+[
+  {
+    "id": "char_017_huang",
+    "name": "煌",
+    "detailPage": "https://m.prts.wiki/w/%E7%85%8C",
+    "modelMetadata": "https://torappu.prts.wiki/assets/char_spine/char_017_huang/meta.json",
+    "modelPrefix": "https://torappu.prts.wiki/assets/char_spine/char_017_huang/",
+    "modelFile": "defaultskin/front/char_017_huang",
+    "phase": 2,
+    "level": 90,
+    "potential": 1,
+    "trust": 0,
+    "module": null,
+    "mastery": 3,
+    "attributes": {
+      "level": 90,
+      "data": {
+        "maxHp": 2821,
+        "atk": 765,
+        "def": 370,
+        "magicResistance": 0.0,
+        "cost": 24,
+        "blockCnt": 3,
+        "moveSpeed": 1.0,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.2,
+        "respawnTime": 70,
+        "hpRecoveryPerSec": 0.0,
+        "spRecoveryPerSec": 1.0,
+        "maxDeployCount": 1,
+        "maxDeckStackCnt": 0,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "baseForceLevel": 0,
+        "stunImmune": false,
+        "silenceImmune": false,
+        "sleepImmune": false,
+        "frozenImmune": false,
+        "levitateImmune": false,
+        "disarmedCombatImmune": false,
+        "fearedImmune": false,
+        "palsyImmune": false,
+        "attractImmune": false,
+        "teleportImmune": false,
+        "groundBoundImmune": false
+      }
+    },
+    "talents": [
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "1",
+        "name": "紧急除颤",
+        "description": "在生命值低于25%时，仅一次回复50%的生命值并在6秒内使生命值不低于50%",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "hp_ratio",
+            "value": 0.25,
+            "valueStr": null
+          },
+          {
+            "key": "huang_t_1[heal].hp_ratio",
+            "value": 0.5,
+            "valueStr": null
+          },
+          {
+            "key": "huang_t_1[lock].min_hp_ratio",
+            "value": 0.5,
+            "valueStr": null
+          },
+          {
+            "key": "huang_t_1[lock].duration",
+            "value": 6.0,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      },
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "2",
+        "name": "严酷训练",
+        "description": "在战场停留15秒后获得<$ba.buffres>抵抗</>",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "one_minus_status_resistance",
+            "value": -0.5,
+            "valueStr": null
+          },
+          {
+            "key": "interval",
+            "value": 15.0,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      }
+    ],
+    "skills": [
+      {
+        "name": "强力击·γ型",
+        "rangeId": null,
+        "description": "下次攻击的攻击力提高至<@ba.vup>{atk_scale:0%}</>",
+        "skillType": "AUTO",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WHEN_ATTACK",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 2,
+          "initSp": 0,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_huang_1",
+        "duration": 0.0,
+        "blackboard": [
+          {
+            "key": "atk_scale",
+            "value": 2.9,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "链锯延伸模块",
+        "rangeId": "2-2",
+        "description": "攻击力<@ba.vup>+{atk:0%}</>，防御力<@ba.vup>+{def:0%}</>，攻击距离<@ba.vup>加长</>\\n<@ba.rem>持续时间无限</>",
+        "skillType": "AUTO",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 70,
+          "initSp": 0,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_huang_2",
+        "duration": -1.0,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 1.0,
+            "valueStr": null
+          },
+          {
+            "key": "def",
+            "value": 0.35,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "沸腾爆裂",
+        "rangeId": null,
+        "description": "技能开启后，攻击力和防御力逐渐增至<@ba.vup>+{atk:0%}</>并对前方一格内的敌方单位进行切割。技能结束时对附近所有敌人造成此时攻击力<@ba.vup>{damage_by_atk_scale:0%}</>的物理伤害，自己流失<@ba.vdown>{hp_ratio:0%}</>的生命值",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 35,
+          "initSp": 25,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_huang_3",
+        "duration": 10.0,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 0.8,
+            "valueStr": null
+          },
+          {
+            "key": "def",
+            "value": 0.8,
+            "valueStr": null
+          },
+          {
+            "key": "hp_ratio",
+            "value": 0.25,
+            "valueStr": null
+          },
+          {
+            "key": "damage_by_atk_scale",
+            "value": 4.0,
+            "valueStr": null
+          }
+        ]
+      }
+    ],
+    "crossCheckNotes": [
+      "PRTS E2/P1/no-module talents match the cached game tables: emergency trigger25%, heal50%, lock50% for6sec once; resistance after15sec.",
+      "S2 auto recovery/auto activation,70SP,0initial,infinite; attack+100%,defense+35%; supplied extended range rather than a literal range+1.",
+      "S3 maintained animation: first8seconds update ATK/DEF once per second then one physical cut to ALL forward ground enemies; at9seconds stats reach maximum then HP loss then 400% currentATK burst in front3x3; total skill clock10sec.",
+      "S3 HP loss cannot kill (floor1). Raw blackboard hp_ratio=.25. Interpreting this as maxHP is inferred from PRTS floor1 note and corroborated by https://www.bilibili.com/opus/337602876354905305; PRTS operator page does not explicitly say current/max.",
+      "S3 special cuts replace normal attack behavior; S1 attack-recovery during S3 is not explicitly specified on the PRTS page and must be documented as an adaptation rather than a verified original mechanic.",
+      "Model Skill_1 family represents S2; Skill_2 family represents S3. No original locomotion animation exists."
+    ]
+  },
+  {
+    "id": "char_340_shwaz",
+    "name": "黑",
+    "detailPage": "https://m.prts.wiki/w/%E9%BB%91",
+    "modelMetadata": "https://torappu.prts.wiki/assets/char_spine/char_340_shwaz/meta.json",
+    "modelPrefix": "https://torappu.prts.wiki/assets/char_spine/char_340_shwaz/",
+    "modelFile": "defaultskin/front/char_340_shwaz",
+    "phase": 2,
+    "level": 90,
+    "potential": 1,
+    "trust": 0,
+    "module": null,
+    "mastery": 3,
+    "attributes": {
+      "level": 90,
+      "data": {
+        "maxHp": 1833,
+        "atk": 840,
+        "def": 225,
+        "magicResistance": 0.0,
+        "cost": 20,
+        "blockCnt": 1,
+        "moveSpeed": 1.0,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.6,
+        "respawnTime": 70,
+        "hpRecoveryPerSec": 0.0,
+        "spRecoveryPerSec": 1.0,
+        "maxDeployCount": 1,
+        "maxDeckStackCnt": 0,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "baseForceLevel": 0,
+        "stunImmune": false,
+        "silenceImmune": false,
+        "sleepImmune": false,
+        "frozenImmune": false,
+        "levitateImmune": false,
+        "disarmedCombatImmune": false,
+        "fearedImmune": false,
+        "palsyImmune": false,
+        "attractImmune": false,
+        "teleportImmune": false,
+        "groundBoundImmune": false
+      }
+    },
+    "talents": [
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "1",
+        "name": "破甲箭头",
+        "description": "攻击时，20%几率当次攻击的攻击力提升至160%，并使命中目标的防御力下降20%，持续5秒",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "atk_scale",
+            "value": 1.6,
+            "valueStr": null
+          },
+          {
+            "key": "def",
+            "value": -0.2,
+            "valueStr": null
+          },
+          {
+            "key": "prob",
+            "value": 0.2,
+            "valueStr": null
+          },
+          {
+            "key": "defdown_duration",
+            "value": 5.0,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      },
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "2",
+        "name": "交叉火力",
+        "description": "场上存在黑和另外至少一名【狙击】干员时，所有【狙击】干员的攻击力+8%",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 0.08,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      }
+    ],
+    "skills": [
+      {
+        "name": "强弩",
+        "rangeId": null,
+        "description": "下一次攻击的攻击力提高至<@ba.vup>{atk_scale:0%}</>，且天赋发动概率提高至<@ba.vup>{talent@prob:0%}</>",
+        "skillType": "AUTO",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WHEN_ATTACK",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 3,
+          "initSp": 0,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_shwaz_1",
+        "duration": 0.0,
+        "blackboard": [
+          {
+            "key": "atk_scale",
+            "value": 2.2,
+            "valueStr": null
+          },
+          {
+            "key": "talent@prob",
+            "value": 0.8,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "暮眼锐瞳",
+        "rangeId": null,
+        "description": "攻击力<@ba.vup>+{atk:0%}</>，天赋的发动概率提高至<@ba.vup>{talent@prob:0%}</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 30,
+          "initSp": 20,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_shwaz_2",
+        "duration": 40.0,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 1.3,
+            "valueStr": null
+          },
+          {
+            "key": "talent@prob",
+            "value": 0.5,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "战术的终结",
+        "rangeId": "4-1",
+        "description": "攻击范围改为前方<@ba.rem>4格</>，攻击间隔<@ba.vdown>略微增大</>，攻击力<@ba.vup>+{atk:0%}</>，天赋的发动概率提高至<@ba.vup>{talent@prob:0%}</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 25,
+          "initSp": 12,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_shwaz_3",
+        "duration": 25.0,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 1.8,
+            "valueStr": null
+          },
+          {
+            "key": "base_attack_time",
+            "value": 0.4,
+            "valueStr": null
+          },
+          {
+            "key": "talent@prob",
+            "value": 1.0,
+            "valueStr": null
+          }
+        ]
+      }
+    ],
+    "crossCheckNotes": [
+      "PRTS E2/P1/no-module talent:20% chance,160% attack scale,20% defense reduction5sec. Second talent8% sniperATK requires another sniper on field; inactive in solo adaptation.",
+      "M3 S1:3attackSP,220%ATK,talent chance80%. S2:30timeSP initial20 duration40 ATK+130% talent chance50%. S3:25timeSP initial12 duration25 ATK+180% talent chance100%,straight4tiles.",
+      "S3 base_attack_time=.4 is additive +0.4seconds, so base interval1.6 becomes2.0seconds before ASPD.",
+      "The detail page does not specify whether the triggering crit benefits from its own DEF debuff. Applying the debuff before that hit is an implementation inference, not an explicitly verified page statement."
+    ]
+  },
+  {
+    "id": "char_2013_cerber",
+    "name": "刻俄柏",
+    "detailPage": "https://m.prts.wiki/w/%E5%88%BB%E4%BF%84%E6%9F%8F",
+    "modelMetadata": "https://torappu.prts.wiki/assets/char_spine/char_2013_cerber/meta.json",
+    "modelPrefix": "https://torappu.prts.wiki/assets/char_spine/char_2013_cerber/",
+    "modelFile": "defaultskin/front/char_2013_cerber",
+    "phase": 2,
+    "level": 90,
+    "potential": 1,
+    "trust": 0,
+    "module": null,
+    "mastery": 3,
+    "attributes": {
+      "level": 90,
+      "data": {
+        "maxHp": 1565,
+        "atk": 667,
+        "def": 128,
+        "magicResistance": 20.0,
+        "cost": 21,
+        "blockCnt": 1,
+        "moveSpeed": 1.0,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.6,
+        "respawnTime": 70,
+        "hpRecoveryPerSec": 0.0,
+        "spRecoveryPerSec": 1.0,
+        "maxDeployCount": 1,
+        "maxDeckStackCnt": 0,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "baseForceLevel": 0,
+        "stunImmune": false,
+        "silenceImmune": false,
+        "sleepImmune": false,
+        "frozenImmune": false,
+        "levitateImmune": false,
+        "disarmedCombatImmune": false,
+        "fearedImmune": false,
+        "palsyImmune": false,
+        "attractImmune": false,
+        "teleportImmune": false,
+        "groundBoundImmune": false
+      }
+    },
+    "talents": [
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "1",
+        "name": "剥壳",
+        "description": "攻击时对目标额外造成相当于其防御力40%的法术伤害",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "atk_scale",
+            "value": 0.4,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      },
+      {
+        "unlockCondition": {
+          "phase": "PHASE_2",
+          "level": 1
+        },
+        "requiredPotentialRank": 0,
+        "prefabKey": "2",
+        "name": "独行长路",
+        "description": "当周围四格内没有其他友方单位时，攻击力+8%，攻击速度+8",
+        "rangeId": null,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 0.08,
+            "valueStr": null
+          },
+          {
+            "key": "attack_speed",
+            "value": 8.0,
+            "valueStr": null
+          }
+        ],
+        "tokenKey": null,
+        "isHideTalent": false
+      }
+    ],
+    "skills": [
+      {
+        "name": "“很冰的斧”",
+        "rangeId": null,
+        "description": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，优先攻击没有被阻挡的目标，并令目标<$ba.root>束缚</><@ba.vup>{duration}</>秒\\n<@ba.rem>可充能{cnt}次</>",
+        "skillType": "AUTO",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 3,
+          "spCost": 6,
+          "initSp": 0,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_cerber_1",
+        "duration": -1.0,
+        "blackboard": [
+          {
+            "key": "atk_scale",
+            "value": 2.1,
+            "valueStr": null
+          },
+          {
+            "key": "duration",
+            "value": 3.0,
+            "valueStr": null
+          },
+          {
+            "key": "cnt",
+            "value": 3.0,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "“很热的刀”",
+        "rangeId": null,
+        "description": "攻击间隔<@ba.vup>超大幅度缩短</>，优先攻击防御力最高的目标",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 40,
+          "initSp": 25,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_cerber_2",
+        "duration": 40.0,
+        "blackboard": [
+          {
+            "key": "base_attack_time",
+            "value": 0.33,
+            "valueStr": null
+          }
+        ]
+      },
+      {
+        "name": "“很重的枪”",
+        "rangeId": "3-3",
+        "description": "攻击范围<@ba.vup>扩大</>，攻击力<@ba.vup>+{atk:0%}</>，伤害类型变为<@ba.vup>物理</>，优先攻击防御力最低的目标，并令其失去特殊能力<@ba.vup>{attack@silence}</>秒",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "spData": {
+          "spType": "INCREASE_WITH_TIME",
+          "levelUpCost": null,
+          "maxChargeTime": 1,
+          "spCost": 80,
+          "initSp": 55,
+          "increment": 1.0
+        },
+        "prefabId": "skchr_cerber_3",
+        "duration": 60.0,
+        "blackboard": [
+          {
+            "key": "atk",
+            "value": 2.1,
+            "valueStr": null
+          },
+          {
+            "key": "attack@silence",
+            "value": 5.0,
+            "valueStr": null
+          }
+        ]
+      }
+    ],
+    "crossCheckNotes": [
+      "PRTS E2/P1/no-module talent extra arts damage is40% of targetDEF, including during physical S3. Isolated talent ATK+8% ASPD+8 with no allied unit in surrounding4tiles.",
+      "M3 S1:6timeSP,3charges,210%ATK,bind3sec,prioritize unblocked. Raw skill duration=-1 is a next-attack skill and is normalized to0 in catalog,not a permanent skill.",
+      "M3 S2:40timeSP initial25 duration40; base_attack_time=.33 is multiplicative (PRTS explicitly *0.33),prioritize highestDEF.",
+      "M3 S3:80timeSP initial55 duration60 ATK+210%; basic damage physical; prioritize lowestDEF; silence5sec. Silence does not remove ordinary arts/ranged basic attacks."
+    ]
+  }
+]

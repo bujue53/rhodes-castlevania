@@ -1,0 +1,65 @@
+PASS unique named surfaces
+PASS ladder 0 starts on a real landing
+PASS ladder 0 ends on a one-way landing
+PASS ladder 0 shaft has no solid obstruction
+PASS ladder 1 starts on a real landing
+PASS ladder 1 ends on a one-way landing
+PASS ladder 1 shaft has no solid obstruction
+PASS ladder 2 starts on a real landing
+PASS ladder 2 ends on a one-way landing
+PASS ladder 2 shaft has no solid obstruction
+PASS ladder 3 starts on a real landing
+PASS ladder 3 ends on a one-way landing
+PASS ladder 3 shaft has no solid obstruction
+PASS ladder 4 starts on a real landing
+PASS ladder 4 ends on a one-way landing
+PASS ladder 4 shaft has no solid obstruction
+PASS crypt_entry is not covered by a solid floor at the same height
+PASS crypt_return is not covered by a solid floor at the same height
+PASS gallery_step is not covered by a solid floor at the same height
+PASS gallery_west is not covered by a solid floor at the same height
+PASS gallery_east is not covered by a solid floor at the same height
+PASS gallery_return is not covered by a solid floor at the same height
+PASS reservoir_upper_entry is not covered by a solid floor at the same height
+PASS reservoir_walkway_west is not covered by a solid floor at the same height
+PASS reservoir_walkway_east is not covered by a solid floor at the same height
+PASS reservoir_loft is not covered by a solid floor at the same height
+PASS reservoir_return is not covered by a solid floor at the same height
+PASS belfry_gallery is not covered by a solid floor at the same height
+PASS belfry_loft is not covered by a solid floor at the same height
+PASS broken_bridge is not covered by a solid floor at the same height
+PASS foyer has a route from the entrance
+PASS entrance_step has a route from the entrance
+PASS court_west has a route from the entrance
+PASS crypt_entry has a route from the entrance
+PASS court_pier has a route from the entrance
+PASS crypt_return has a route from the entrance
+PASS court_east has a route from the entrance
+PASS crypt_floor has a route from the entrance
+PASS gallery_step has a route from the entrance
+PASS gallery_west has a route from the entrance
+PASS gallery_east has a route from the entrance
+PASS gallery_return has a route from the entrance
+PASS reservoir_entry has a route from the entrance
+PASS reservoir_floor has a route from the entrance
+PASS reservoir_step has a route from the entrance
+PASS reservoir_exit has a route from the entrance
+PASS reservoir_upper_entry has a route from the entrance
+PASS reservoir_walkway_west has a route from the entrance
+PASS reservoir_walkway_east has a route from the entrance
+PASS reservoir_loft has a route from the entrance
+PASS reservoir_return has a route from the entrance
+PASS maintenance_tunnel has a route from the entrance
+PASS belfry_entry has a route from the entrance
+PASS belfry_court has a route from the entrance
+PASS altar_step has a route from the entrance
+PASS altar_dais has a route from the entrance
+PASS belfry_gallery has a route from the entrance
+PASS belfry_loft has a route from the entrance
+PASS broken_bridge has a route from the entrance
+PASS final_arena has a route from the entrance
+PASS 地下药藏 has a reachable supporting surface
+PASS 观测台补给 has a reachable supporting surface
+PASS 钟楼补给 has a reachable supporting surface
+PASS maintenance tunnel clears the crouched collider
+ALL PASSED: 64 layout checks. Runtime traversal tests provide the physics verification.

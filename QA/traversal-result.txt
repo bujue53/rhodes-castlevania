@@ -1,0 +1,1 @@
+PASS: final Windows player validated all four room families, both wall sides, mantles, low ceilings, exterior overhangs, ladder-free lower returns, wall kick + air jump, sealed gates, plunge damage/SP/buffer, exploration rewards and run reset. Included in QA/runtime.log.

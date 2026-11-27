@@ -1,0 +1,27 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Builds/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/Research/*.html
+/Research/*.zip
+/Research/*table.json
+/Research/enemy_database.json
+*.csproj
+*.sln
+*.pidb
+*.suo
+/Tools/bin/
+/Tools/obj/
+/QA/.dotnet/
+/Deliverables/
+
+# Release binaries are distributed through GitHub Releases.
+/Builds/
+/QA/.release-tools/
+/QA/.installed-tests/
+/QA/github-release-status.json
+/QA/*installer*.log
+/Tools/__pycache__/
+!/Tools/*.csproj
