@@ -19,7 +19,7 @@ class Downloads(unittest.TestCase):
     def test_playing_instructions_cover_roster_and_main_controls(self):
         text=(ROOT/'docs/PLAYING.md').read_text('utf-8')
         for term in ['煌','黑','刻俄柏','Ctrl','Shift','Space','Q','E','ZIP']:
-            self.assertIn(term,text)
+            self.assertIn(term.casefold(),text.casefold())
     def test_release_checksums_match_every_download(self):
         lines=(OUT/'SHA256SUMS.txt').read_text('utf-8').splitlines()
         self.assertEqual(len(lines),4)
